@@ -28,18 +28,19 @@ All contributions must also follow five ground rules:
 
 ## Editing the Rolling Register (`register/`)
 
-Each record is one YAML file at `register/<domain>/<id>.yml`, where `<domain>` is `law`, `incidents`, `ai`, or `controls` and `<id>` is lowercase kebab-case matching the filename.
+Each record is one YAML file at `register/<domain>/<id>.yml`, where `<domain>` is `law`, `incidents`, `ai`, or `controls` and `<id>` is lowercase kebab-case matching the filename. Tag `tracks` with `cyber`, `ai-governance`, or both — shared items are edited once and rendered into the unified horizon plus each matching track's `HORIZON.md`.
 
 ```yaml
 id: example-item
 title: "Short, factual title"
 domain: law                   # law | incidents | ai | controls
+tracks: [cyber, ai-governance]# non-empty subset of: cyber, ai-governance
 status: active                # active | watch | retired | superseded | scored
 confidence: confirmed         # confirmed | claimed | proposed | forecast
 audience: [board, all]        # subset of: board, all, code
 delivery: [internal-it, legal]# optional: board, internal-it, msp, vendor, engineering, legal
 jurisdiction: "AU-Cth"        # optional
-plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+plan_ref: cyber/infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
 target_date: 2027-06-30       # YYYY-MM-DD (set either target_date OR horizon, not both)
 horizon: null                 # 14 | 90 | 180 | 360 | watch
 date_label: null              # optional display override
@@ -52,7 +53,7 @@ sources:
     url: null                 # verified https:// URL or null
 ```
 
-Do **not** edit `HORIZON.md` or files inside `horizon/` directly — they are generated from `register/`.
+Do **not** edit `HORIZON.md`, `horizon/`, `cyber/HORIZON.md`, `cyber/horizon/`, `ai-governance/HORIZON.md`, or `ai-governance/horizon/` directly — they are generated from `register/`.
 
 ### Local Validation
 

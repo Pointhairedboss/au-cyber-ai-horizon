@@ -1,6 +1,8 @@
 id: exposed-test-environments
 title: Exposed test/staging environments holding real personal data
 domain: incidents
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -11,7 +13,7 @@ delivery:
 - msp
 - engineering
 jurisdiction: AU
-plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+plan_ref: cyber/infrastructure-plan.md#2-priority-checks-first-14-days
 target_date: null
 horizon: 14
 date_label: Dec 2026 wave

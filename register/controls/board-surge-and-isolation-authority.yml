@@ -1,6 +1,8 @@
 id: board-surge-and-isolation-authority
 title: Approve 12-month security budget surge & standing isolation authority
 domain: controls
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -8,7 +10,7 @@ audience:
 delivery:
 - board
 jurisdiction: AU
-plan_ref: board-paper.md
+plan_ref: cyber/board-paper.md
 target_date: null
 horizon: 14
 date_label: Days 1–14

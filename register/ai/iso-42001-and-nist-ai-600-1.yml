@@ -1,0 +1,31 @@
+id: iso-42001-and-nist-ai-600-1
+title: AS ISO/IEC 42001:2023 & NIST AI 600-1 (GenAI Profile)
+domain: ai
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+- code
+delivery:
+- board
+- legal
+- engineering
+jurisdiction: AU / Global
+plan_ref: ai-governance/ai-adoption-plan.md#6-australian-accountability--governance-frameworks-and-board-kpis
+target_date: null
+horizon: 180
+date_label: Adopted Feb / Jul 2024
+added_in: v2026.12.1
+review_by: 2027-09-15
+summary: Standards Australia adopted ISO/IEC 42001:2023 (certifiable AI Management System standard, aligned
+  with ISO 27001/9001 structure) in February 2024. NIST AI 600-1 (July 2024) extends NIST AI RMF 1.0 with
+  12 generative-AI risk categories across Govern, Map, Measure, and Manage.
+action: 'Right-size your framework: use NAIC AI6 first, draw on NIST AI 600-1 for technical GenAI risk
+  reviews, and assess AS ISO/IEC 42001 alignment if enterprise/government buyers or auditors require a
+  formal AIMS.'
+sources:
+- label: Standards Australia AS ISO/IEC 42001:2023 (standards.org.au); NIST AI 600-1 (nist.gov)
+  url: null

@@ -1,6 +1,8 @@
 id: oss-maintainer-programs
 title: 'OSS maintainer programs: Patch the Planet & Anthropic OSS Scanner'
 domain: ai
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -8,7 +10,7 @@ audience:
 delivery:
 - engineering
 jurisdiction: Global
-plan_ref: code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
+plan_ref: cyber/code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
 target_date: null
 horizon: 90
 date_label: Opt-in / cohort intake

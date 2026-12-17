@@ -1,6 +1,9 @@
 id: winter-sittings-sa-ai-rc
 title: End of Winter sittings & SA AI Royal Commission report
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:

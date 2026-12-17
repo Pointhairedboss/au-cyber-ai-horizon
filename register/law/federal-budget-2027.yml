@@ -1,6 +1,9 @@
 id: federal-budget-2027
 title: 2027–28 Federal Budget (AI & cyber funding test)
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:

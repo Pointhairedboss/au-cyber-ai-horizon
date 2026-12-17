@@ -14,10 +14,13 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 CORE_CITED_DOCS = (
-    "board-paper.md",
-    "infrastructure-plan.md",
-    "code-security-plan.md",
     "review-regulatory-outlook.md",
+    "cyber/board-paper.md",
+    "cyber/infrastructure-plan.md",
+    "cyber/code-security-plan.md",
+    "ai-governance/board-paper.md",
+    "ai-governance/ai-adoption-plan.md",
+    "ai-governance/ai-builder-plan.md",
 )
 
 DISALLOWED_RE = re.compile(
@@ -138,7 +141,7 @@ def check_citations(errors: list[str]) -> None:
             errors.append(f"Missing core document: {fn}")
             continue
         lines = p.read_text(encoding="utf-8").splitlines()
-        if fn == "board-paper.md":
+        if Path(fn).name == "board-paper.md":
             body, refs = "\n".join(lines[:-1]), lines[-1]
             defined = sorted(set(int(x) for x in re.findall(r"\*\*\[(\d+)\]\*\*", refs)))
         else:

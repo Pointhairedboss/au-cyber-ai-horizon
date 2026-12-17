@@ -1,6 +1,9 @@
 id: soci-cirmp-annual-report
 title: SOCI Act annual Board-approved CIRMP report due
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:
@@ -11,7 +14,7 @@ delivery:
 - internal-it
 - legal
 jurisdiction: AU-Cth
-plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+plan_ref: cyber/infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
 target_date: 2027-09-28
 horizon: null
 date_label: 28 Sep 2027 (30 Jun FY)

@@ -1,0 +1,27 @@
+id: ai-builder-eval-containment-and-hitl
+title: Gate custom AI & agents with evals, OWASP checks, containment & HITL
+domain: controls
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- code
+delivery:
+- engineering
+jurisdiction: Global
+plan_ref: ai-governance/ai-builder-plan.md#4-the-6-stage-build-to-operate-workflow
+target_date: null
+horizon: 90
+date_label: Days 15–90
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: Prevents hallucinated external commitments, indirect prompt injection, unauthorised tool calls,
+  and unlicensed training data from shipping to production.
+action: 'For every custom LLM/RAG/agent feature: assign a risk tier and owner, verify data/copyright provenance,
+  run a golden evaluation set + adversarial tests (OWASP ASI01–ASI10), enforce least-privilege read/write
+  tool boundaries and egress containment, require human approval on consequential external actions, and
+  log prompts/tool calls/overrides.'
+sources:
+- label: AI Builder Plan (ai-governance/ai-builder-plan.md); OWASP (owasp.org); ASD (cyber.gov.au)
+  url: null

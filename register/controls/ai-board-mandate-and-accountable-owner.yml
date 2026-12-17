@@ -1,0 +1,26 @@
+id: ai-board-mandate-and-accountable-owner
+title: Appoint an AI accountable owner & approve interim governance resolutions
+domain: controls
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+delivery:
+- board
+jurisdiction: AU
+plan_ref: ai-governance/board-paper.md
+target_date: null
+horizon: 14
+date_label: Days 1–14
+added_in: v2026.12.1
+review_by: 2027-03-17
+summary: Aligns AI accountability with NAIC AI6 Practice 1 ('Decide who is accountable') and existing
+  directors' duties before adoption scales informally.
+action: 'Adapt and table `ai-governance/board-paper.md`: designate one senior Accountable Owner, approve
+  interim data-classification & acceptable-use rules, authorise a 14-day AI inventory (including executive
+  and vendor tools), and add six AI governance KPIs to quarterly ARC reporting.'
+sources:
+- label: AI Governance Board Paper (ai-governance/board-paper.md); NAIC AI6 (ai.gov.au)
+  url: null

@@ -7,7 +7,7 @@ body:
     id: location
     attributes:
       label: File and section
-      placeholder: "e.g., infrastructure-plan.md — Section 6"
+      placeholder: "e.g., cyber/infrastructure-plan.md — Section 6 (or ai-governance/ai-adoption-plan.md)"
     validations:
       required: true
   - type: textarea

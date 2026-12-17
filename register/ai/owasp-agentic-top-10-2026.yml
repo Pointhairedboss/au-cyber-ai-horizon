@@ -1,0 +1,28 @@
+id: owasp-agentic-top-10-2026
+title: OWASP Top 10 for Agentic Applications (2026) — ASI01 to ASI10
+domain: ai
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- code
+delivery:
+- engineering
+jurisdiction: Global
+plan_ref: ai-governance/ai-builder-plan.md#3-evaluation-red-teaming--agentic-risks
+target_date: null
+horizon: 90
+date_label: 2026 release
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: 'The OWASP GenAI Security Project''s Top 10 for Agentic Applications (2026) catalogues risks
+  specific to tool-calling, stateful, autonomous agents: Goal Hijack (ASI01), Tool Misuse (ASI02), Identity/Privilege
+  Abuse (ASI03), Agentic Supply Chain (ASI04), Unexpected Code Execution (ASI05), Memory/Context Poisoning
+  (ASI06), Insecure Inter-Agent Communication (ASI07), Cascading Failures (ASI08), Human-Agent Trust Exploitation
+  (ASI09), and Rogue Agents (ASI10).'
+action: Use ASI01–ASI10 as the threat-modelling and pre-release red-team checklist for every agentic workflow
+  or MCP-connected tool before granting write or external-action permissions.
+sources:
+- label: OWASP GenAI Security Project, Top 10 for Agentic Applications 2026 (owasp.org)
+  url: null

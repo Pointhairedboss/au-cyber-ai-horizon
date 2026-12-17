@@ -1,0 +1,31 @@
+id: shadow-ai-and-embedded-features
+title: Unsanctioned shadow AI & silently enabled embedded SaaS AI
+domain: incidents
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- internal-it
+- legal
+- vendor
+jurisdiction: AU / Global
+plan_ref: ai-governance/ai-adoption-plan.md#2-first-14-days-visibility-without-a-blanket-ban
+target_date: null
+horizon: 14
+date_label: Ongoing pattern
+added_in: v2026.12.1
+review_by: 2027-03-17
+summary: 'Organisations routinely hold AI exposure even with no formal AI project: staff and executives
+  using free or personal paid subscriptions, browser extensions/OAuth add-ons, contractors bringing external
+  tools, and existing SaaS vendors toggling on embedded AI features (often with offshore processing or
+  default opt-out training).'
+action: Replace blanket bans (which drive usage underground) with a 14-day no-blame inventory, review
+  corporate-card/SSO/OAuth logs, query top SaaS vendors on embedded AI, and publish a clear sanctioned
+  workspace.
+sources:
+- label: OAIC guidance on commercially available AI products (oaic.gov.au); NAIC AI6 (ai.gov.au)
+  url: null

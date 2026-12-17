@@ -1,6 +1,9 @@
 id: digital-duty-of-care-sch2
 title: Digital Duty of Care Act Sch. 2 & EU AI Act Annex III commence
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:

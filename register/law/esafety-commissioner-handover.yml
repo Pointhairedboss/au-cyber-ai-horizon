@@ -1,6 +1,9 @@
 id: esafety-commissioner-handover
 title: eSafety Commissioner handover and 12-month governance review
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:

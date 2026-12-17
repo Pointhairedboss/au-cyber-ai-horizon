@@ -1,6 +1,8 @@
 id: wa-pris-breach-scheme
 title: WA notifiable information breach scheme commences
 domain: law
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -10,7 +12,7 @@ delivery:
 - legal
 - internal-it
 jurisdiction: AU-WA
-plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+plan_ref: cyber/infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
 target_date: 2027-01-01
 horizon: null
 date_label: null

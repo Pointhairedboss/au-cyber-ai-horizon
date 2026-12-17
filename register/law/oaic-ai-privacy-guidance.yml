@@ -1,0 +1,32 @@
+id: oaic-ai-privacy-guidance
+title: OAIC guidance on commercial AI products & training/fine-tuning
+domain: law
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+- code
+delivery:
+- legal
+- internal-it
+- engineering
+jurisdiction: AU-Cth
+plan_ref: ai-governance/ai-adoption-plan.md#6-australian-accountability--governance-frameworks-and-board-kpis
+target_date: null
+horizon: 90
+date_label: Published 21 Oct 2024
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: The OAIC's two October 2024 guidance documents confirm that Privacy Act 1988 obligations apply
+  to both inputs entered into and outputs inferred by AI systems, strongly advise against entering personal
+  or sensitive information into publicly available generative AI tools, and cover fine-tuning/adapting
+  models (including PIAs, data minimisation, and APP 10 accuracy).
+action: Prohibit entering personal or sensitive information into free/public generative AI tools, run
+  a Privacy Impact Assessment before deploying or fine-tuning models on personal data, and update privacy
+  policies/collection notices.
+sources:
+- label: OAIC AI privacy guidance (21 Oct 2024) (oaic.gov.au)
+  url: null

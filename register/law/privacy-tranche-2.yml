@@ -1,6 +1,9 @@
 id: privacy-tranche-2
 title: Privacy Act Tranche 2 reform (exposure draft)
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: watch
 confidence: proposed
 audience:
@@ -9,7 +12,7 @@ audience:
 delivery:
 - legal
 jurisdiction: AU-Cth
-plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+plan_ref: cyber/infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
 target_date: null
 horizon: 360
 date_label: Not yet introduced

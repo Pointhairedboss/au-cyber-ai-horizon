@@ -1,6 +1,9 @@
 id: asd-agentic-ai-sandboxing
 title: ASD/ACSC guidance on securing AI testing environments & agentic harnesses
 domain: ai
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:
@@ -10,7 +13,7 @@ delivery:
 - engineering
 - internal-it
 jurisdiction: AU / Five Eyes
-plan_ref: code-security-plan.md#2-step-0--mandatory-sandbox--safety-pre-flight
+plan_ref: cyber/code-security-plan.md#2-step-0--mandatory-sandbox--safety-pre-flight
 target_date: null
 horizon: 90
 date_label: Published Sep–Dec 2026

@@ -1,6 +1,9 @@
 id: privacy-apps-adm
 title: Privacy Act APPs 1.7–1.9 (ADM transparency) in force
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:
@@ -10,7 +13,7 @@ delivery:
 - legal
 - internal-it
 jurisdiction: AU-Cth
-plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+plan_ref: cyber/infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
 target_date: 2026-12-10
 horizon: null
 date_label: null

@@ -1,8 +1,8 @@
 # Single source of truth for the current rolling-horizon snapshot.
 # Bump `version` and `as_of` when cutting a new tagged release, then run:
 #   python scripts/build_horizon.py --since <previous_version>
-version: v2026.12
+version: v2026.12.1
 as_of: 2026-12-17
-previous_version: null
+previous_version: v2026.12
 cadence: "Quarterly (plus out-of-band patch releases for major operational shifts)"
 next_scheduled_review: 2027-03-17

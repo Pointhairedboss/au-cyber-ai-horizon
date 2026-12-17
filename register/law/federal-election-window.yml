@@ -1,6 +1,9 @@
 id: federal-election-window
 title: Next Australian federal election window (institutional form)
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: watch
 confidence: confirmed
 audience:

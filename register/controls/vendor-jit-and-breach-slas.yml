@@ -1,6 +1,9 @@
 id: vendor-jit-and-breach-slas
 title: Tier top 20 vendors with JIT remote access & breach-notice SLAs
 domain: controls
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:
@@ -11,7 +14,7 @@ delivery:
 - vendor
 - legal
 jurisdiction: AU
-plan_ref: infrastructure-plan.md#4-if-you-buy-software-instead-of-building-it-bridge-to-doc-b
+plan_ref: cyber/infrastructure-plan.md#4-if-you-buy-software-instead-of-building-it-bridge-to-doc-b
 target_date: null
 horizon: 180
 date_label: Days 60–180 (ongoing)

@@ -4,11 +4,11 @@
 | :--- | :--- |
 | **To** | Board of Directors / Audit & Risk Committee — `[Organisation Name]` |
 | **From** | `[Chief Executive Officer / Chair, Audit & Risk Committee / CIO]` |
-| **Date** | 17 December 2026 *(Snapshot `v2026.12` — or `[Meeting Date]`)* |
+| **Date** | 17 December 2026 *(Snapshot `v2026.12.1` — or `[Meeting Date]`)* |
 | **Subject** | **Proposed 12-Month Cybersecurity Uplift & AI-Assisted Defense Posture (2026–2027)** |
 | **Action Required** | **For Decision** — approval of four interim resolutions *(Section 1)* |
 | **Classification** | Board-in-Confidence *(attached guides are built solely from public sources)* |
-| **Attachments** | **A *(all organisations)*:** [Infrastructure Security Plan](./infrastructure-plan.md) · **B *(if maintaining code/repos)*:** [Code Security Plan](./code-security-plan.md) · *See also:* [90/180/360-Day Horizon](./HORIZON.md) |
+| **Attachments** | **A *(all organisations)*:** [Infrastructure Security Plan](./infrastructure-plan.md) · **B *(if maintaining code/repos)*:** [Code Security Plan](./code-security-plan.md) · *See also:* [Cyber Horizon](./HORIZON.md) · [AI Governance Track](../ai-governance/board-paper.md) |
 
 ---
 

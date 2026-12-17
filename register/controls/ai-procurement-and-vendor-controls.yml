@@ -1,0 +1,30 @@
+id: ai-procurement-and-vendor-controls
+title: Embed AI clauses into vendor procurement & review existing SaaS
+domain: controls
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- legal
+- internal-it
+- vendor
+jurisdiction: AU
+plan_ref: ai-governance/ai-adoption-plan.md#4-buying-ai--managing-embedded-saas-features
+target_date: null
+horizon: 90
+date_label: Days 15–90
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: Most organisations' AI risk enters through commercial SaaS contracts, renewals, and sub-processors
+  rather than custom models.
+action: 'Update vendor questionnaires and contracts to lock in: opt-out/no-training on organisational
+  data, storage *and* inference location, opt-in toggle for new embedded AI features, sub-processor &
+  model-change notice, 24–72h AI-incident notice, audit/logging access, IP/copyright terms, and data-deletion
+  on exit.'
+sources:
+- label: AI Adoption Plan, Section 4 (ai-governance/ai-adoption-plan.md)
+  url: null

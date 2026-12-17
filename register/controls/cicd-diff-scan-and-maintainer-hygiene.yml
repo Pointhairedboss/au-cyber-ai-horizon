@@ -1,6 +1,8 @@
 id: cicd-diff-scan-and-maintainer-hygiene
 title: Automate PR diff scanning & harden maintainer/CI supply chain
 domain: controls
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -8,7 +10,7 @@ audience:
 delivery:
 - engineering
 jurisdiction: Global
-plan_ref: code-security-plan.md#5-cicd--pull-request-automation
+plan_ref: cyber/code-security-plan.md#5-cicd--pull-request-automation
 target_date: null
 horizon: 180
 date_label: Days 60–180

@@ -1,0 +1,26 @@
+id: esafety-governance-review-due
+title: eSafety 12-month governance review & acting term concludes
+domain: law
+tracks:
+- ai-governance
+status: watch
+confidence: confirmed
+audience:
+- board
+delivery:
+- legal
+- board
+jurisdiction: AU-Cth
+plan_ref: review-regulatory-outlook.md#51-is-such-an-agency-inevitable
+target_date: 2028-01-16
+horizon: null
+date_label: Jan 2028 (12 mo)
+added_in: v2026.12.1
+review_by: 2027-10-15
+summary: The acting eSafety Commissioner's 12-month term and the accompanying government governance review
+  conclude in January 2028, informing whether digital-safety and AI oversight stay separate or merge.
+action: Monitor review findings for changes to enforcement posture under the Digital Duty of Care Act
+  2026 and potential integration with Australia's announced AI safety regulator.
+sources:
+- label: Minister for Communications announcement (infrastructure.gov.au)
+  url: null

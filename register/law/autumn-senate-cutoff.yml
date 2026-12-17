@@ -1,6 +1,9 @@
 id: autumn-senate-cutoff
 title: Autumn Senate two-thirds cut-off
 domain: law
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:

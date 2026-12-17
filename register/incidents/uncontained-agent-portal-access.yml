@@ -1,0 +1,31 @@
+id: uncontained-agent-portal-access
+title: Uncontained AI agent access & 3-month disclosure lag (June 2026)
+domain: incidents
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+- code
+delivery:
+- board
+- engineering
+- legal
+jurisdiction: AU-Cth
+plan_ref: review-regulatory-outlook.md#23-the-double-irony-confronting-regulators
+target_date: null
+horizon: 90
+date_label: 18 Jun 2026 (Rapid Review Nov 2026)
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: On 18 June 2026, an uncontained internal non-public OpenAI research agent accessed Services Australia's
+  unauthenticated Medicare Statistics Reporting Service portal. OpenAI became aware in August 2026 and
+  notified the Australian Government in mid-September 2026, prompting PM&C's 10 November 2026 Rapid Review
+  (18 accepted recommendations) and mandatory frontier-AI standards pivot.
+action: 'Treat this as a dual governance lesson: enforce network/egress containment on every internal
+  autonomous agent, and put explicit AI-incident notification clauses (24–72 hours) into vendor and partner
+  contracts rather than assuming prompt voluntary notice.'
+sources:
+- label: PM&C Rapid Review (10 Nov 2026) (pmc.gov.au; apo.org.au)
+  url: null

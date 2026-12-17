@@ -1,0 +1,29 @@
+id: dta-ai-policy-v2-1
+title: DTA Policy for the responsible use of AI in government (v2.1)
+domain: law
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+delivery:
+- legal
+- internal-it
+jurisdiction: AU-Cth (NCEs)
+plan_ref: ai-governance/ai-adoption-plan.md#6-australian-accountability--governance-frameworks-and-board-kpis
+target_date: null
+horizon: 90
+date_label: v2.0 Dec 2025 / v2.1 Oct 2026
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: Mandatory for non-corporate Commonwealth entities (NCEs) — and widely mirrored in Commonwealth
+  procurement and state-sector benchmarks. Requires a designated Accountable Official, an annually updated
+  public transparency statement, an accountable owner per in-scope AI use case, and an internal use-case
+  register shared with the DTA bi-annually.
+action: If you are a Commonwealth agency or a supplier delivering AI-enabled services to government, align
+  your accountable-owner structure, transparency statement, and use-case register with DTA v2.1.
+sources:
+- label: DTA Policy for the responsible use of AI in government v2.1 (21 Oct 2026) (digital.gov.au)
+  url: null

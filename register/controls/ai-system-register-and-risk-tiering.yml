@@ -1,0 +1,30 @@
+id: ai-system-register-and-risk-tiering
+title: Stand up an AI systems & agent register with risk-tiered sign-off
+domain: controls
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- internal-it
+- legal
+- board
+jurisdiction: AU
+plan_ref: ai-governance/ai-adoption-plan.md#3-the-90-to-360-day-governance-uplift
+target_date: null
+horizon: 180
+date_label: Days 30–180
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: A single living register supports NAIC AI6 Practice 4, DTA v2.1, APP 1.7–1.9 ADM disclosures,
+  Digital Duty of Care risk assessments, and AS ISO/IEC 42001.
+action: 'Record every sanctioned AI tool, custom model, embedded SaaS feature, and autonomous agent with:
+  named owner, purpose, risk tier (Low / Medium / High), data classes, whether it triggers APP 1.7–1.9
+  or DDC duties, authorised tools/APIs (for agents), human-override/kill-switch path, PIA status, and
+  next review date.'
+sources:
+- label: NAIC AI6 (ai.gov.au); DTA v2.1 (digital.gov.au); AS ISO/IEC 42001:2023
+  url: null

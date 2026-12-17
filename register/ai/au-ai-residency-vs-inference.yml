@@ -1,6 +1,9 @@
 id: au-ai-residency-vs-inference
 title: Australian data residency vs. overseas model inference
 domain: ai
+tracks:
+- cyber
+- ai-governance
 status: active
 confidence: confirmed
 audience:
@@ -12,7 +15,7 @@ delivery:
 - internal-it
 - engineering
 jurisdiction: AU
-plan_ref: code-security-plan.md#11-step-by-step-applying-to-openai-daybreak-and-subsidised-credits
+plan_ref: cyber/code-security-plan.md#11-step-by-step-applying-to-openai-daybreak-and-subsidised-credits
 target_date: null
 horizon: 90
 date_label: Verify per platform

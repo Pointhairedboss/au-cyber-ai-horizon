@@ -1,0 +1,32 @@
+id: naic-ai6-guidance
+title: NAIC Guidance for AI Adoption ("AI6" — six essential practices)
+domain: ai
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+- code
+delivery:
+- board
+- internal-it
+- engineering
+- legal
+jurisdiction: AU-Cth
+plan_ref: ai-governance/ai-adoption-plan.md#1-why-put-lightweight-governance-in-place-now
+target_date: null
+horizon: 90
+date_label: Released Oct 2025
+added_in: v2026.12.1
+review_by: 2027-06-15
+summary: 'Australia''s National AI Centre (DISR) released the Guidance for AI Adoption in October 2025,
+  replacing the 2024 10-guardrail Voluntary AI Safety Standard with six essential practices (AI6) across
+  two guides: Foundations (SMEs/general adoption) and Implementation practices (developers/higher-risk
+  deployments), plus starter policy, screening, and register templates.'
+action: Adopt NAIC AI6 as your baseline cross-sector taxonomy — Foundations for everyday organisational
+  rollout and Implementation practices (including DEV actions) for custom or higher-risk AI systems.
+sources:
+- label: National AI Centre, Guidance for AI Adoption (Oct 2025) (ai.gov.au)
+  url: null

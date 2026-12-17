@@ -1,13 +1,13 @@
 # AI-Assisted Code Security Manual: Daybreak, Codex Security & Peer Programs
 
-**Technical Plan for Software Engineers, Engineering Leads & Open-Source Maintainers** · **Snapshot:** `v2026.12` (17 December 2026) · **Distribution:** Safe to share publicly *(built exclusively from publicly documented programs, advisories, and documentation — see References)*
+**Technical Plan for Software Engineers, Engineering Leads & Open-Source Maintainers** · **Snapshot:** `v2026.12.1` (17 December 2026) · **Distribution:** Safe to share publicly *(built exclusively from publicly documented programs, advisories, and documentation — see References)*
 
 > [!NOTE]
 > **Scope & companion documents (Doc B of a three-document pack):**
 > - **This document (Doc B)** is strictly for **teams and maintainers who write or maintain code repositories** (plus web agencies and software vendors).
 > - **If your organisation does not maintain code** — or for **universal infrastructure controls** (24/7 SOC/MDR, MFA, least privilege, helpdesk vishing, RMM blocking, backups, server patching, and executive questions for internal IT or MSPs) — start with **Doc A:** [Baseline Cybersecurity & Infrastructure Uplift Guide](./infrastructure-plan.md). *(Code scanning does not replace identity, endpoint, or operational controls.)*
 > - **For executive/Board sign-off:** See the 1-page [Board & ARC Cover Paper](./board-paper.md).
-> - **Rolling horizon & policy review:** [90/180/360-Day Horizon](./HORIZON.md) · [Regulatory Outlook & Review](./review-regulatory-outlook.md)
+> - **Rolling horizon & policy review:** [Cyber Horizon](./HORIZON.md) · [Unified Horizon](../HORIZON.md) · [Regulatory Outlook](../review-regulatory-outlook.md) · [AI Governance Track](../ai-governance/README.md)
 
 ## Overview
 

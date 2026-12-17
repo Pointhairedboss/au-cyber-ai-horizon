@@ -1,6 +1,8 @@
 id: php2shell-core-rce
 title: PHP2Shell critical unauthenticated RCE (CVE-2026-109618 / 109619)
 domain: incidents
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -11,7 +13,7 @@ delivery:
 - msp
 - engineering
 jurisdiction: Global
-plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+plan_ref: cyber/infrastructure-plan.md#2-priority-checks-first-14-days
 target_date: null
 horizon: 14
 date_label: Patched 21 Oct 2026

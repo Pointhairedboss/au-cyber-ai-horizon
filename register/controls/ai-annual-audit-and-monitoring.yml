@@ -1,0 +1,31 @@
+id: ai-annual-audit-and-monitoring
+title: Post-deployment monitoring, annual transparency review & audit
+domain: controls
+tracks:
+- ai-governance
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+- code
+delivery:
+- board
+- internal-it
+- engineering
+- legal
+jurisdiction: AU
+plan_ref: ai-governance/ai-adoption-plan.md#3-the-90-to-360-day-governance-uplift
+target_date: null
+horizon: 360
+date_label: Days 90–360 (recurring)
+added_in: v2026.12.1
+review_by: 2027-09-15
+summary: Upstream model updates, prompt edits, and shifting user data cause performance drift and subtle
+  bias over time; statutory disclosures must stay aligned with actual use.
+action: Monitor accuracy, override rates, complaints, and cost/latency on live AI systems; run an annual
+  review of your privacy policy (APPs 1.7–1.9), public AI transparency statement, high-risk vendor attestations,
+  and kill-switch/fallback drills; evaluate AS ISO/IEC 42001 readiness if commercially required.
+sources:
+- label: NAIC AI6 Practice 5 (ai.gov.au); AS ISO/IEC 42001:2023 (standards.org.au)
+  url: null

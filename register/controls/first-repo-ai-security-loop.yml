@@ -1,6 +1,8 @@
 id: first-repo-ai-security-loop
 title: Run the 6-stage sandboxed AI security loop on one boundary repo
 domain: controls
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -8,7 +10,7 @@ audience:
 delivery:
 - engineering
 jurisdiction: Global
-plan_ref: code-security-plan.md#4-the-6-stage-end-to-end-defensive-workflow
+plan_ref: cyber/code-security-plan.md#4-the-6-stage-end-to-end-defensive-workflow
 target_date: null
 horizon: 90
 date_label: Days 15–90

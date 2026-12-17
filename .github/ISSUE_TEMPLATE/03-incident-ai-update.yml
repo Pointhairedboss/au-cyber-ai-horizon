@@ -8,6 +8,16 @@ body:
       value: |
         **Do not post unpatched vulnerabilities, exploit code, or confidential incident details.** Only share publicly disclosed advisories and clearly distinguish *confirmed* vs. *claimed* facts.
   - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Cyber Defense (cyber/)
+        - AI Governance (ai-governance/)
+        - Both tracks
+    validations:
+      required: true
+  - type: dropdown
     id: domain
     attributes:
       label: Category

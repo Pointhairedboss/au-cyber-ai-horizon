@@ -1,6 +1,8 @@
 id: vishing-rmm-extortion
 title: Helpdesk vishing, RMM abuse & data-theft extortion wave
 domain: incidents
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -10,7 +12,7 @@ delivery:
 - internal-it
 - msp
 jurisdiction: AU
-plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+plan_ref: cyber/infrastructure-plan.md#2-priority-checks-first-14-days
 target_date: null
 horizon: 14
 date_label: Dec 2026 wave

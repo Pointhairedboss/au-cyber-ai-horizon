@@ -1,6 +1,8 @@
 id: openai-daybreak-codex-security
 title: OpenAI Daybreak (Blue/Red) & @openai/codex-security CLI
 domain: ai
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -10,7 +12,7 @@ delivery:
 - engineering
 - internal-it
 jurisdiction: Global
-plan_ref: code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
+plan_ref: cyber/code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
 target_date: null
 horizon: 90
 date_label: Open for KYB intake

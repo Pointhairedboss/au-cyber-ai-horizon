@@ -1,13 +1,13 @@
 # Baseline Cybersecurity & Infrastructure Uplift Plan
 
-**Operational Plan for Australian Executives, Boards & IT Teams** · **Snapshot:** `v2026.12` (17 December 2026) · **Audience:** All organisations *(no software development required)* · **Distribution:** Safe to share publicly *(built exclusively from public sources — see References)*
+**Operational Plan for Australian Executives, Boards & IT Teams** · **Snapshot:** `v2026.12.1` (17 December 2026) · **Audience:** All organisations *(no software development required)* · **Distribution:** Safe to share publicly *(built exclusively from public sources — see References)*
 
 > [!NOTE]
 > **Part of a modular three-document pack:**
 > - **Start here (this document — Doc A):** Universal operational and infrastructure controls for *every* organisation (identity, patching, 24/7 monitoring, backups, and vendors).
 > - **For teams with code or repositories (Doc B):** [AI-Assisted Code Security Manual](./code-security-plan.md) — hand this to your engineering lead, open-source maintainers, or external web/software agency.
 > - **For Board sign-off (Cover):** [Board & ARC Cover Paper](./board-paper.md) *(one-page decision memo with proposed resolutions and budget placeholders)*.
-> - **Rolling horizon & policy review:** [90/180/360-Day Horizon](./HORIZON.md) · [Regulatory Outlook & Review](./review-regulatory-outlook.md)
+> - **Rolling horizon & policy review:** [Cyber Horizon](./HORIZON.md) · [Unified Horizon](../HORIZON.md) · [Regulatory Outlook](../review-regulatory-outlook.md) · [AI Governance Track](../ai-governance/README.md)
 
 ---
 

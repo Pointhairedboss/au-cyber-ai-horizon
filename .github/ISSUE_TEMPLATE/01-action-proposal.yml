@@ -8,6 +8,16 @@ body:
       value: |
         No Git knowledge required. Please share **public information only** — never post active incidents, unpatched flaws, or confidential material.
   - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Cyber Defense (cyber/)
+        - AI Governance (ai-governance/)
+        - Both tracks
+    validations:
+      required: true
+  - type: dropdown
     id: audience
     attributes:
       label: Primary audience

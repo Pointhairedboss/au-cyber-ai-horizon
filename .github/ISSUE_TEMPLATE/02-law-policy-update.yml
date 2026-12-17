@@ -3,6 +3,16 @@ description: Report a new Act, commencement date, parliamentary milestone, prude
 title: "[Law]: "
 labels: ["law", "triage"]
 body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Both tracks (shared)
+        - Cyber Defense (cyber/)
+        - AI Governance (ai-governance/)
+    validations:
+      required: true
   - type: input
     id: instrument
     attributes:

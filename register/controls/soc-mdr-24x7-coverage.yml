@@ -1,6 +1,8 @@
 id: soc-mdr-24x7-coverage
 title: Establish 24/7 detection & response (internal SOC or MDR)
 domain: controls
+tracks:
+- cyber
 status: active
 confidence: confirmed
 audience:
@@ -11,7 +13,7 @@ delivery:
 - msp
 - vendor
 jurisdiction: AU
-plan_ref: infrastructure-plan.md#3-the-90-day-to-12-month-operational-uplift
+plan_ref: cyber/infrastructure-plan.md#3-the-90-day-to-12-month-operational-uplift
 target_date: null
 horizon: 90
 date_label: Days 1–60
