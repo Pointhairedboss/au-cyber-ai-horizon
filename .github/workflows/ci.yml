@@ -32,3 +32,6 @@ jobs:
 
       - name: Run repository integrity checks
         run: python scripts/check_repo.py
+
+      - name: Smoke-test example organisation profile
+        run: python scripts/build_profile.py profile.example.yml --check-only

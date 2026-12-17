@@ -4,6 +4,7 @@ domain: ai
 tracks:
 - cyber
 - ai-governance
+decay_profile: enacted-guidance
 status: active
 confidence: confirmed
 audience:
@@ -18,7 +19,14 @@ target_date: null
 horizon: 90
 date_label: Published Sep–Dec 2026
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  any_of:
+  - has_code_repos: true
+  - ai_surfaces:
+    - builds-agents
+    - builds-llm-rag
 summary: ASD/ACSC's Securing AI Testing Environments (Nov 2026), Agentic AI Harnesses (Sep 2026), and
   updated Careful Adoption of Agentic AI Services (Dec 2026) emphasise independent infrastructure containment
   rather than relying on prompts or model safeguards alone.
@@ -28,3 +36,5 @@ action: Run any reduced-refusal security agent inside a disposable container/VM 
 sources:
 - label: ASD/ACSC & CISA agentic AI guidance, Sep–Dec 2026 (cyber.gov.au; cisa.gov)
   url: null
+  url_status: domain-only
+  verified_at: *id001

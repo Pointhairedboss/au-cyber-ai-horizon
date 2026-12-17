@@ -3,6 +3,7 @@ title: Embed AI clauses into vendor procurement & review existing SaaS
 domain: controls
 tracks:
 - ai-governance
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -18,6 +19,7 @@ target_date: null
 horizon: 90
 date_label: Days 15–90
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
 summary: Most organisations' AI risk enters through commercial SaaS contracts, renewals, and sub-processors
   rather than custom models.
@@ -28,3 +30,5 @@ action: 'Update vendor questionnaires and contracts to lock in: opt-out/no-train
 sources:
 - label: AI Adoption Plan, Section 4 (ai-governance/ai-adoption-plan.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

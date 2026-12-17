@@ -7,6 +7,26 @@ All notable releases are tagged using calendar versioning (`vYYYY.MM`, with `vYY
 
 ---
 
+## [v2026.12.3] — 2026-12-17
+
+Externalised the repository's vocabulary, decay lifecycle, evidence-verification rubric, forecasting/refresh protocols, and profile-based tailoring engine so no logic stays hidden in chat history or local tooling.
+
+### Added — Ontology, ADSR Decay & Health Reporting
+- [ontology.yml](./ontology.yml) — single, intentionally flat controlled vocabulary (tracks, domains, statuses, 10 profile-predicate axes, URL statuses, overlay maturities) plus **8 ADSR-inspired decay profiles** (`cve-flash`, `threat-wave`, `pending-law`, `forecast`, `tool-program`, `dated-milestone`, `enacted-guidance`, `evergreen-control`).
+- [horizon/health.md](./horizon/health.md) — auto-generated register health & evidence-coverage report showing freshness states (`fresh`, `review-due`, `stale`, `expired`), decay-profile counts, upcoming reviews, and the transparent count of `verified` direct URLs vs. `domain-only` entries.
+- [methodology/](./methodology/README.md) — model-agnostic documentation of the flat ontology, ADSR formula, URL rubric, fail-safe `when:` semantics, [bet-protocol.md](./methodology/bet-protocol.md), and [refresh-runbook.md](./methodology/refresh-runbook.md) (with copy-paste research prompt).
+
+### Added — Tailored Profile Engine, Overlays & Live URL Verifier
+- [profile.example.yml](./profile.example.yml) & [scripts/build_profile.py](./scripts/build_profile.py) — builds a tailored scoping plan (`out/PLAN.md`, gitignored along with `profile.yml`) with per-item *"why included"* traces, a mandatory *"Filtered Out — Confirm With Counsel"* appendix, and `unsure = include` fail-safe matching.
+- [overlays/](./overlays/README.md) — opt-in composable sector overlays with maturity tiers (`experimental | community | verified`), starting with two `experimental` examples: [sector-apra-finance.yml](./overlays/sector-apra-finance.yml) and [sector-dangerous-goods-ot.yml](./overlays/sector-dangerous-goods-ot.yml).
+- [scripts/verify_urls.py](./scripts/verify_urls.py) & `.github/workflows/verify-urls.yml` — weekly (and on-demand) HTTP(S) link verifier running on GitHub Actions to detect broken links and forbid search-redirect hosts.
+
+### Changed — Register & Validation
+- Migrated all **49** register records to include `decay_profile`, `last_verified`, explicit `sources[].url_status` & `verified_at`, optional `when:` predicates (25 scoped, 24 universal), and a structured `forecast:` block on `frontier-ai-forecast-2027.yml` (odds, priors, falsification, scoring source).
+- Updated [scripts/build_horizon.py](./scripts/build_horizon.py), [scripts/check_repo.py](./scripts/check_repo.py), `.github/workflows/ci.yml` (adds `build_profile.py --check-only` smoke test), and `.github/workflows/review-due.yml` (reports ADSR freshness states).
+
+---
+
 ## [v2026.12.2] — 2026-12-17
 
 Targeted accuracy and cadence updates surfaced by a post-release reality check *(see [horizon/delta.md](./horizon/delta.md) for the register diff since `v2026.12.1`)*.

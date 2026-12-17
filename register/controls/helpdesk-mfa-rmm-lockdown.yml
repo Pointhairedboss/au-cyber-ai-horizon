@@ -3,6 +3,7 @@ title: Lock down helpdesk resets, phishing-resistant MFA, RMM & OAuth
 domain: controls
 tracks:
 - cyber
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -16,6 +17,7 @@ target_date: null
 horizon: 14
 date_label: Days 1–14
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: Closes the highest-frequency credential and social-engineering entry points with minimal new
   software spend.
@@ -25,3 +27,5 @@ action: Require out-of-band verification for MFA/password resets; roll out FIDO2
 sources:
 - label: Infrastructure Security Plan, Section 2 (infrastructure-plan.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

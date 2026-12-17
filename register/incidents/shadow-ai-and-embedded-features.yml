@@ -3,6 +3,7 @@ title: Unsanctioned shadow AI & silently enabled embedded SaaS AI
 domain: incidents
 tracks:
 - ai-governance
+decay_profile: threat-wave
 status: active
 confidence: confirmed
 audience:
@@ -18,6 +19,7 @@ target_date: null
 horizon: 14
 date_label: Ongoing pattern
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: 'Organisations routinely hold AI exposure even with no formal AI project: staff and executives
   using free or personal paid subscriptions, browser extensions/OAuth add-ons, contractors bringing external
@@ -29,3 +31,5 @@ action: Replace blanket bans (which drive usage underground) with a 14-day no-bl
 sources:
 - label: OAIC guidance on commercially available AI products (oaic.gov.au); NAIC AI6 (ai.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

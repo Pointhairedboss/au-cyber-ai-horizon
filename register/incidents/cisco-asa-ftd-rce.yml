@@ -3,6 +3,7 @@ title: Cisco Secure Firewall ASA/FTD critical RCE (CVE-2026-131524)
 domain: incidents
 tracks:
 - cyber
+decay_profile: cve-flash
 status: active
 confidence: confirmed
 audience:
@@ -16,15 +17,21 @@ target_date: null
 horizon: 14
 date_label: ACSC Critical 17 Dec 2026
 added_in: v2026.12.2
+last_verified: &id001 2026-12-17
 review_by: 2027-03-25
+when:
+  stack_tags:
+  - cisco-asa-ftd
 summary: Actively exploited CVSS 10.0 heap-based buffer overflow (CVE-2026-131524) in the VPN web server
   of Cisco Secure Firewall ASA and FTD software enabling unauthenticated remote code execution as root
-  (or DoS), alongside four related high-risk authentication-bypass and VPN session-hijacking flaws
-  flagged in ASD/ACSC's 17 December 2026 Critical alert.
-action: Identify every internet-facing Cisco Secure Firewall ASA/FTD appliance, apply Cisco's fixed
-  release immediately (or restrict/disable exposed VPN web-server interfaces per vendor guidance),
-  and hunt logs for compromise indicators.
+  (or DoS), alongside four related high-risk authentication-bypass and VPN session-hijacking flaws flagged
+  in ASD/ACSC's 17 December 2026 Critical alert.
+action: Identify every internet-facing Cisco Secure Firewall ASA/FTD appliance, apply Cisco's fixed release
+  immediately (or restrict/disable exposed VPN web-server interfaces per vendor guidance), and hunt logs
+  for compromise indicators.
 sources:
 - label: ASD/ACSC Critical alert (17 Dec 2026) (cyber.gov.au); Rapid7 / Sophos advisories (rapid7.com;
     sophos.com)
   url: null
+  url_status: domain-only
+  verified_at: *id001

@@ -4,6 +4,7 @@ domain: ai
 tracks:
 - cyber
 - ai-governance
+decay_profile: tool-program
 status: active
 confidence: confirmed
 audience:
@@ -20,6 +21,7 @@ target_date: null
 horizon: 90
 date_label: Verify per platform
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
 summary: Storage at rest in Australia does not automatically guarantee in-country model inference (for
   example, OpenAI stores at rest in AU for eligible Enterprise/Edu/API workspaces while inference runs
@@ -30,3 +32,5 @@ action: Keep scanned repositories strictly code-only (scrubbed of secrets and re
 sources:
 - label: OpenAI AU data residency documentation (openai.com); vendor residency disclosures
   url: null
+  url_status: domain-only
+  verified_at: *id001

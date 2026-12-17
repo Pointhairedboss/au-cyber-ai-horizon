@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: forecast
 status: active
 confidence: forecast
 audience:
@@ -17,12 +18,34 @@ target_date: 2027-12-31
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-07-01
 summary: 'Falsifiable prediction (~3:1 subjective odds, ~75%): at 23:59 AEDT on 31 December 2027, zero
   of the five mandatory frontier-AI developer obligations announced on 10 November 2026 will be legally
   commenced with live statutory civil penalties.'
 action: Do not treat the announced headline bill as your 2027 compliance anchor; score this forecast openly
   against the Federal Register of Legislation (legislation.gov.au) after 31 December 2027.
+forecast:
+  odds: ~3:1
+  probability_pct: 75
+  scoring_date: 2027-12-31
+  scoring_source: Federal Register of Legislation (legislation.gov.au)
+  falsification: Fails if even 1 of the 5 announced mandatory frontier-AI developer obligations (lifecycle
+    security, serious-risk management, independent evaluations, published governance frameworks, or mandatory
+    rapid AI-incident reporting) is legally commenced and operable with live civil penalties by 23:59
+    AEDT on 31 December 2027 — even via a Cyber Security Act or SOCI Act amendment enforced by an existing
+    agency. Bare framework commencement without operational rules does not falsify.
+  priors:
+  - '2024–26 AU digital base rate: 6 of 8 post-Assent milestones took >= 12 months (75%; 7/10 = 70% Laplace),
+    excluding pre-Assent drafting.'
+  - 'Two-stage subjective gate: pass by 1 Jul (~0.38) x live by 31 Dec (~0.45) + pass Aug–Dec (~0.30)
+    x rapid start (~0.10) = ~0.20 loss chance (~80% P(0 live)).'
+  - 'Four-path falsification union: ~67–71% P(0 live); primary loss path is a fast-tracked narrow incident-reporting
+    or SB 53-style disclosure clause.'
+  - Dec 2026 breach wave treated as roughly offsetting (urgency pulls fast-lane up; ARTEX being open-source
+    pulls focus toward cyber/SOCI).
 sources:
 - label: Joint Ministerial Announcement, 10 Nov 2026 (defence.gov.au; industry.gov.au); legislation.gov.au
   url: null
+  url_status: domain-only
+  verified_at: *id001

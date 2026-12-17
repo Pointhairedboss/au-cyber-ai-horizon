@@ -3,6 +3,7 @@ title: Exposed test/staging environments holding real personal data
 domain: incidents
 tracks:
 - cyber
+decay_profile: threat-wave
 status: active
 confidence: confirmed
 audience:
@@ -18,6 +19,7 @@ target_date: null
 horizon: 14
 date_label: Dec 2026 wave
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: Unauthorised access to exposed test environments featured prominently in December 2026's Australian
   breach wave (including Australia Post, affecting ~5M customers plus current/former staff).
@@ -26,3 +28,5 @@ action: Inventory all public-facing IPs and staging servers, move non-production
 sources:
 - label: December 2026 Australian breach reporting (theguardian.com; straitstimes.com)
   url: null
+  url_status: domain-only
+  verified_at: *id001

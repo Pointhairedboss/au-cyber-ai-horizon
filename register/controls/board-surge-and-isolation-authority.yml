@@ -3,6 +3,7 @@ title: Approve 12-month security budget surge & standing isolation authority
 domain: controls
 tracks:
 - cyber
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -15,6 +16,7 @@ target_date: null
 horizon: 14
 date_label: Days 1–14
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: Pre-authorise operational action before an incident hits so leadership is not debating downtime
   or emergency spend during a 31-minute exploit window.
@@ -24,3 +26,5 @@ action: 'Adapt and table `board-paper.md`: ring-fenced up-to-2× 12-month surge 
 sources:
 - label: Board & ARC Cover Paper (board-paper.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

@@ -3,6 +3,7 @@ title: Active targeting of ASP.NET / IIS (CVE-2026-142748, 145705) & edge system
 domain: incidents
 tracks:
 - cyber
+decay_profile: cve-flash
 status: active
 confidence: confirmed
 audience:
@@ -18,16 +19,23 @@ target_date: null
 horizon: 14
 date_label: ACSC Critical 10–11 Dec 2026
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-25
+when:
+  stack_tags:
+  - dotnet-iis
+  - public-web-apps
 summary: Concurrent December 2026 enterprise intrusions in Australia included critical flaws in Microsoft
   web stacks flagged by ASD/ACSC Critical alerts — CVE-2026-142748 ("NemesIIS", pre-auth RCE on ASP.NET
-  / .NET Framework, 10 Dec 2026) and CVE-2026-145705 ("IIS2Bleed", Windows HTTP.sys unauthenticated
-  information disclosure/memory leak chainable to RCE, alongside CVE-2026-105519, 11 Dec 2026) — plus
-  broader targeting of VPN gateways, firewalls, and CMS plugins.
+  / .NET Framework, 10 Dec 2026) and CVE-2026-145705 ("IIS2Bleed", Windows HTTP.sys unauthenticated information
+  disclosure/memory leak chainable to RCE, alongside CVE-2026-105519, 11 Dec 2026) — plus broader targeting
+  of VPN gateways, firewalls, and CMS plugins.
 action: Apply current Microsoft security updates across all .NET Framework, ASP.NET, and IIS / HTTP.sys
-  servers, plus VPN gateways, firewalls, and CMS plugins; retire unauthenticated legacy portals and
-  close exposed RDP, SMB, and SSH ports.
+  servers, plus VPN gateways, firewalls, and CMS plugins; retire unauthenticated legacy portals and close
+  exposed RDP, SMB, and SSH ports.
 sources:
 - label: ASD/ACSC Critical alerts, 10–11 Dec 2026 (cyber.gov.au); Microsoft / Talos / Tenable (microsoft.com;
     talosintelligence.com; tenable.com)
   url: null
+  url_status: domain-only
+  verified_at: *id001

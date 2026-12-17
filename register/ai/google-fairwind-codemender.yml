@@ -3,6 +3,7 @@ title: Google CodeMender, Big Sleep & Gemini Titanium (Fairwind Beacon)
 domain: ai
 tracks:
 - cyber
+decay_profile: tool-program
 status: active
 confidence: confirmed
 audience:
@@ -16,7 +17,12 @@ target_date: null
 horizon: 90
 date_label: Invite / application
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
+when:
+  any_of:
+  - has_code_repos: true
+  - soci_designated_asset: true
 summary: Google DeepMind runs CodeMender (autonomous patching), Big Sleep, and the Fairwind Beacon program
   for Gemini Titanium (announced December 2026), gated to approved critical infrastructure, allied governments,
   and authorised researchers.
@@ -25,3 +31,5 @@ action: If eligible (critical infrastructure or security research), apply in par
 sources:
 - label: Google DeepMind Fairwind Program & CodeMender (deepmind.google)
   url: null
+  url_status: domain-only
+  verified_at: *id001

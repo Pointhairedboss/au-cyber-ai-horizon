@@ -3,6 +3,7 @@ title: No Copyright Act text-and-data-mining (TDM) exception in Australia
 domain: law
 tracks:
 - ai-governance
+decay_profile: enacted-guidance
 status: active
 confidence: confirmed
 audience:
@@ -17,7 +18,15 @@ target_date: null
 horizon: 90
 date_label: Active (CAIRG licensing track)
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  any_of:
+  - ai_surfaces:
+    - builds-llm-rag
+    - builds-agents
+    - trains-or-finetunes
+  - has_code_repos: true
 summary: The Australian Government rejected introducing a broad text-and-data-mining (TDM) exception to
   the Copyright Act 1968, prioritising a licensing-led approach through the Copyright and AI Reference
   Group (CAIRG). Unlicensed ingestion of third-party copyright works for model training carries live infringement
@@ -28,3 +37,5 @@ action: Do not assume a TDM safe harbour when training, fine-tuning, or indexing
 sources:
 - label: Attorney-General's Department & CAIRG copyright announcements (ag.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

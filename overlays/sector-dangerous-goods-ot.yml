@@ -1,0 +1,27 @@
+id: sector-dangerous-goods-ot
+title: Dangerous Goods, Major Hazard Facilities & OT/SCADA Overlay
+maturity: experimental
+owner: "Unassigned — seeking practitioner steward"
+last_verified: 2026-12-17
+review_by: 2027-06-15
+when:
+  any_of:
+    - sectors: [dangerous-goods]
+    - safety_flags: [major-hazard, ot-scada]
+role_substitutions:
+  "[Operations / Safety Lead]": "[Plant / MHF Safety Officer & Chief Engineer]"
+additions:
+  - title: Do not auto-patch or auto-isolate OT / safety-instrumented systems (SIS)
+    detail: Exclude PLC/SCADA, distributed control systems, and safety-instrumented systems from automated patching and automated EDR host isolation. Use strict network air-gapping/segmentation, brokered jump hosts, virtual patching/IPS, and engineering change-control windows.
+    sources:
+      - label: ASD Essentials for Operational Technology (Oct 2026) (cyber.gov.au)
+        url: null
+        url_status: domain-only
+  - title: Major Hazard Facility (MHF) Safety Case & WHS Chapter 9
+    detail: Under Chapter 9 of Australia's model WHS Regulations (enacted via state/territory WHS regulators; Schedules 15–18), sites holding >= 10% of a Schedule 15 threshold quantity of hazardous chemicals must notify the WHS regulator, and determined MHFs require licensing, a Safety Management System (SMS), a Safety Case, and tested emergency plans. Confirm cyber/OT failure scenarios and manual-safe-shutdown fallbacks are reflected inside the SMS and Safety Case.
+    sources:
+      - label: Safe Work Australia, Model WHS Regulations Ch. 9 & Sch. 15–18 (safeworkaustralia.gov.au)
+        url: null
+        url_status: domain-only
+  - title: Human-in-the-loop for any AI touching physical processes
+    detail: Treat any AI/agentic tool influencing scheduling, dosing, alarms, maintenance lockouts, or emergency procedures as High risk under the AI Builder Plan — read-only advisory unless formally engineered and approved under your SMS and safety-case change process.

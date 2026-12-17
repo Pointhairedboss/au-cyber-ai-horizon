@@ -3,6 +3,7 @@ title: Run 14-day shadow-AI inventory, publish 4 data tiers & audit permissions
 domain: controls
 tracks:
 - ai-governance
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -16,6 +17,7 @@ target_date: null
 horizon: 14
 date_label: Days 1–14
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: Gives staff a safe, clear path to use sanctioned tools while stopping personal, confidential,
   or regulated records from leaking into unvetted or public GenAI platforms.
@@ -26,3 +28,5 @@ action: Run a 14-day no-blame survey covering staff, executives, and contractors
 sources:
 - label: AI Adoption Plan, Section 2 (ai-governance/ai-adoption-plan.md); OAIC (oaic.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

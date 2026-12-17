@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: pending-law
 status: watch
 confidence: confirmed
 audience:
@@ -17,6 +18,7 @@ target_date: null
 horizon: watch
 date_label: Due by May 2028
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-12-01
 summary: The next Australian federal election is due by May 2028 (following eSafety's 12-month governance
   review due January 2028), which may reshape whether AI oversight lands in a standalone regulator, merged
@@ -26,3 +28,5 @@ action: Keep multi-year governance programs anchored on durable risk controls (i
 sources:
 - label: Policy & institutional outlook (review-regulatory-outlook.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

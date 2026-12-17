@@ -3,6 +3,7 @@ title: Post-deployment monitoring, annual transparency review & audit
 domain: controls
 tracks:
 - ai-governance
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -20,6 +21,7 @@ target_date: null
 horizon: 360
 date_label: Days 90–360 (recurring)
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-09-15
 summary: Upstream model updates, prompt edits, and shifting user data cause performance drift and subtle
   bias over time; statutory disclosures must stay aligned with actual use.
@@ -29,3 +31,5 @@ action: Monitor accuracy, override rates, complaints, and cost/latency on live A
 sources:
 - label: NAIC AI6 Practice 5 (ai.gov.au); AS ISO/IEC 42001:2023 (standards.org.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

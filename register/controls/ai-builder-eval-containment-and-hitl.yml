@@ -3,6 +3,7 @@ title: Gate custom AI & agents with evals, OWASP checks, containment & HITL
 domain: controls
 tracks:
 - ai-governance
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -15,7 +16,13 @@ target_date: null
 horizon: 90
 date_label: Days 15–90
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  ai_surfaces:
+  - builds-llm-rag
+  - builds-agents
+  - trains-or-finetunes
 summary: Prevents hallucinated external commitments, indirect prompt injection, unauthorised tool calls,
   and unlicensed training data from shipping to production.
 action: 'For every custom LLM/RAG/agent feature: assign a risk tier and owner, verify data/copyright provenance,
@@ -25,3 +32,5 @@ action: 'For every custom LLM/RAG/agent feature: assign a risk tier and owner, v
 sources:
 - label: AI Builder Plan (ai-governance/ai-builder-plan.md); OWASP (owasp.org); ASD (cyber.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

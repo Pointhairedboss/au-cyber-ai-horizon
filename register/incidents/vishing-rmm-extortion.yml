@@ -3,6 +3,7 @@ title: Helpdesk vishing, RMM abuse & data-theft extortion wave
 domain: incidents
 tracks:
 - cyber
+decay_profile: threat-wave
 status: active
 confidence: confirmed
 audience:
@@ -17,6 +18,7 @@ target_date: null
 horizon: 14
 date_label: Dec 2026 wave
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: 'Confirmed pattern across ASD FY25–26 reporting and late-2026 extortion campaigns: phone social
   engineering (vishing) targeting helpdesk MFA resets, abuse of legitimate RMM tools (AnyDesk, Quick Assist,
@@ -28,5 +30,9 @@ action: Enforce out-of-band callback/video verification for every password or MF
 sources:
 - label: Cyber Daily, 15 Dec 2026 (2027 Dataleaks claiming 43 mostly AU orgs)
   url: https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident
+  url_status: verified
+  verified_at: *id001
 - label: ASD Annual Cyber Threat Report 2025–26 (asd.gov.au; cyber.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

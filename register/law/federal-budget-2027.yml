@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -17,6 +18,7 @@ target_date: 2027-05-11
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-05-25
 summary: In the December 2026 MYEFO, PM&C's Office of AI was funded for 2026–27 only (A$11.3M) with no
   separate published line item for the announced AI safety regulator. Budget night tests whether multi-year
@@ -26,3 +28,5 @@ action: Check whether the Budget funds the standalone AI safety regulator, exten
 sources:
 - label: PM&C Parliamentary Sittings 2027 (pmc.gov.au); MYEFO 2026–27 (budget.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

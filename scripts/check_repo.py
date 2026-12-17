@@ -76,7 +76,7 @@ def collect_anchors(md_text: str) -> set[str]:
 def check_markdown_files(errors: list[str]) -> None:
     md_files = sorted(
         p for p in REPO_ROOT.rglob("*.md")
-        if ".git" not in p.parts
+        if ".git" not in p.parts and "out" not in p.parts
     )
     texts: dict[Path, str] = {}
     anchors: dict[Path, set[str]] = {}
@@ -101,7 +101,7 @@ def check_markdown_files(errors: list[str]) -> None:
             if in_fence:
                 continue
             dm = DISALLOWED_RE.search(ln)
-            if dm and not rel.startswith("scripts/"):
+            if dm and not rel.startswith(("scripts/", "methodology/")):
                 errors.append(f"{rel}:{i}: disallowed path/string {dm.group(0)!r}")
             for bm in BT_URL_RE.finditer(ln):
                 errors.append(f"{rel}:{i}: URL wrapped in backticks: {bm.group(0)}")
@@ -209,12 +209,39 @@ def check_plan_refs(errors: list[str]) -> None:
                 errors.append(f"{rel}: plan_ref anchor missing: #{frag} in {path_part}")
 
 
+def check_overlays_and_ontology(errors: list[str]) -> None:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import build_horizon as bh
+    import build_profile as bp
+
+    try:
+        ont = bh.load_ontology()
+    except Exception as exc:
+        errors.append(f"ontology.yml: {exc}")
+        return
+    ov_dir = REPO_ROOT / "overlays"
+    if ov_dir.exists():
+        for p in sorted(ov_dir.glob("*.yml")):
+            rel = p.relative_to(REPO_ROOT).as_posix()
+            try:
+                bh.validate_overlay(yaml.safe_load(p.read_text(encoding="utf-8")), rel, ont)
+            except Exception as exc:
+                errors.append(f"{rel}: {exc}")
+    ex = REPO_ROOT / "profile.example.yml"
+    if ex.exists():
+        try:
+            bp.validate_profile(yaml.safe_load(ex.read_text(encoding="utf-8")), ont, "profile.example.yml")
+        except Exception as exc:
+            errors.append(f"profile.example.yml: {exc}")
+
+
 def main() -> int:
     errors: list[str] = []
     check_markdown_files(errors)
     check_citations(errors)
     check_github_yaml(errors)
     check_plan_refs(errors)
+    check_overlays_and_ontology(errors)
     if errors:
         print(f"FAILED ({len(errors)} error(s)):", file=sys.stderr)
         for e in errors:

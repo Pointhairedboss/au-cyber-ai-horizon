@@ -3,6 +3,7 @@ title: National standards for AI data-centre infrastructure (30 MW+)
 domain: law
 tracks:
 - ai-governance
+decay_profile: pending-law
 status: watch
 confidence: proposed
 audience:
@@ -16,7 +17,12 @@ target_date: null
 horizon: 360
 date_label: Consultation closed Oct 2026
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  sectors:
+  - data-storage
+  - energy
 summary: Following National Cabinet's 26 August 2026 agreement, PM&C consulted in September–October 2026
   on nationally consistent standards for data-centre facilities of 30 MW or more, covering energy, water,
   and security considerations.
@@ -25,3 +31,5 @@ action: If you operate, fund, or procure long-term capacity from large Australia
 sources:
 - label: PM&C Office of AI consultation paper (17 Sep 2026) (pmc.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

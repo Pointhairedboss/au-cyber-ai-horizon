@@ -52,18 +52,18 @@ jobs:
               raise SystemExit(0)
 
           body_lines = [
-              f"Automated monthly check (`{today}`): **{len(due)}** active/watch register item(s) have reached or passed their `review_by` date.",
+              f"Automated monthly check (`{today}`): **{len(due)}** active/watch register item(s) are `review-due`, `stale`, or `expired` under their ADSR decay profile.",
               "",
-              "| Review By | Overdue | Domain | Item | File |",
-              "| :--- | :---: | :--- | :--- | :--- |",
+              "| State | Review By | Overdue | Profile | Item | File |",
+              "| :--- | :--- | :---: | :--- | :--- | :--- |",
           ]
           for row in due:
               body_lines.append(
-                  f"| `{row['review_by']}` | {row['days_overdue']}d | `{row['domain']}` | {row['title']} | `{row['path']}` |"
+                  f"| `{row['state']}` | `{row['review_by']}` | {row['days_overdue']}d | `{row['decay_profile']}` | {row['title']} | `{row['path']}` |"
               )
           body_lines.extend([
               "",
-              "Update each file's `review_by` (or change `status` to `retired` / `superseded` / `scored`), then run `python scripts/build_horizon.py`.",
+              "Update each file's `last_verified` (or change `status` to `retired` / `superseded` / `scored`), then run `python scripts/build_horizon.py`.",
           ])
           body = "\n".join(body_lines)
 

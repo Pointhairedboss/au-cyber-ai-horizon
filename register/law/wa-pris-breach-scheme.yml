@@ -3,6 +3,7 @@ title: WA notifiable information breach scheme commences
 domain: law
 tracks:
 - cyber
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -17,7 +18,18 @@ target_date: 2027-01-01
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-01-15
+when:
+  jurisdictions:
+  - AU-WA
+  any_of:
+  - entity_type:
+    - state-territory-gov
+    - local-gov
+    - university
+  - supply_chain_roles:
+    - state-govt-contractor
 summary: Mandatory reporting of serious personal-information breaches begins under Western Australia's
   Privacy and Responsible Information Sharing Act 2024 for WA public-sector entities and applicable contracted
   service providers.
@@ -26,3 +38,5 @@ action: Check whether you are a WA public entity or bound as a contracted servic
 sources:
 - label: WA Privacy and Responsible Information Sharing Act 2024 (wa.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

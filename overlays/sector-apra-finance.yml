@@ -1,0 +1,27 @@
+id: sector-apra-finance
+title: APRA-Regulated Financial Services Overlay
+maturity: experimental
+owner: "Unassigned — seeking practitioner steward"
+last_verified: 2026-12-17
+review_by: 2027-06-15
+when:
+  any_of:
+    - apra_regulated: true
+    - supply_chain_roles: [apra-material-provider]
+role_substitutions:
+  "[Operations / Safety Lead]": "[Chief Risk Officer (CRO)]"
+additions:
+  - title: APRA CPS 234 — 72-hour information-security incident notice
+    detail: Notify APRA as soon as possible and no later than 72 hours after becoming aware of a material information-security incident (and verify third-party controls matching asset criticality).
+    sources:
+      - label: APRA Prudential Standard CPS 234 (apra.gov.au)
+        url: null
+        url_status: domain-only
+  - title: APRA CPS 230 — Operational Risk Management (24h / 72h clocks)
+    detail: Commenced 1 July 2025. Notify APRA within 24 hours of a disruption to a critical operation exceeding board-approved tolerance levels, and within 72 hours of a material operational-risk incident. Maintain a register of material service providers (including material AI/cloud vendors).
+    sources:
+      - label: APRA Prudential Standard CPS 230 & draft CRS 230.0 (apra.gov.au)
+        url: null
+        url_status: domain-only
+  - title: Vendor breach-notification SLA alignment
+    detail: Require material service providers (including managed IT and AI vendors) to notify you well inside APRA's 24-hour tolerance-level disruption clock (aim for <= 4–8 hours for critical operations).

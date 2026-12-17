@@ -1,0 +1,215 @@
+# Controlled Vocabulary & ADSR Decay Profiles (Single Source of Truth)
+#
+# Design rule: KEEP THIS FLAT. No class hierarchies, no OWL-style nesting.
+# Add a new tag ONLY when at least one register/ item or overlays/ file actually
+# filters on it. Read by scripts/build_horizon.py, scripts/build_profile.py,
+# and scripts/check_repo.py.
+
+schema_version: 1
+
+# ---------------------------------------------------------------------------
+# 1. ADSR-Inspired Lifecycle / Decay Profiles
+#    (Attack = how fast it hits, Decay = review_days, Sustain = stale_days,
+#     Release = expire_days after last_verified if not renewed.)
+#    Freshness state is computed automatically from (date, last_verified,
+#    target_date, decay_profile):
+#      fresh -> review-due -> stale -> expired
+# ---------------------------------------------------------------------------
+decay_profiles:
+  cve-flash:
+    description: "Fast-moving active CVE or zero-day advisory. Must be checked frequently and retired once superseded."
+    review_days: 14
+    stale_days: 30
+    expire_days: 90
+  threat-wave:
+    description: "Active exploitation pattern, extortion campaign, or emerging shadow-AI trend."
+    review_days: 30
+    stale_days: 60
+    expire_days: 120
+  pending-law:
+    description: "Unenacted bill, exposure draft, consultation, or pending subordinate rule."
+    review_days: 60
+    stale_days: 90
+    expire_days: 180
+  forecast:
+    description: "Falsifiable prediction with a target scoring date; must be scored shortly after target_date."
+    review_days: 60
+    stale_days: 90
+    expire_days: 365
+    post_target_grace_days: 7
+  tool-program:
+    description: "Defensive AI program, CLI/SDK, residency posture, or vendor access tier."
+    review_days: 90
+    stale_days: 120
+    expire_days: 180
+  dated-milestone:
+    description: "Fixed statutory commencement, parliamentary sitting cut-off, or annual filing date."
+    review_days: 90
+    stale_days: 120
+    expire_days: 365
+    post_target_grace_days: 14
+  enacted-guidance:
+    description: "Published regulator guidance, government policy, or adopted standard."
+    review_days: 180
+    stale_days: 270
+    expire_days: 365
+  evergreen-control:
+    description: "Durable operational, board, or engineering control."
+    review_days: 180
+    stale_days: 270
+    expire_days: 540
+
+# ---------------------------------------------------------------------------
+# 2. Core Register Enumerations
+# ---------------------------------------------------------------------------
+tracks:
+  - cyber
+  - ai-governance
+
+domains:
+  - law
+  - incidents
+  - ai
+  - controls
+
+statuses:
+  - active
+  - watch
+  - retired
+  - superseded
+  - scored
+
+archive_statuses:
+  - retired
+  - superseded
+  - scored
+
+confidences:
+  - confirmed
+  - claimed
+  - proposed
+  - forecast
+
+audiences:
+  - board
+  - all
+  - code
+
+deliveries:
+  - board
+  - internal-it
+  - msp
+  - vendor
+  - engineering
+  - legal
+
+url_statuses:
+  - verified      # Direct URL checked (HTTP 200 / verified content match, not a search redirect)
+  - domain-only   # Issuing body, title, date & domain recorded; canonical deep URL not yet pinned
+  - unverified    # URL supplied in a PR but not yet verified by scripts/verify_urls.py
+  - paywalled     # Direct URL confirmed to exist behind a paywall/login
+  - broken        # Previously verified URL now returning 4xx/5xx or unreachable
+
+overlay_maturities:
+  - experimental  # Proof-of-concept; requires practitioner review before relying on it
+  - community     # Reviewed by at least one community domain practitioner
+  - verified      # Maintained by a named domain steward with verified direct-URL citations
+
+# ---------------------------------------------------------------------------
+# 3. Flat Organisation-Profile Vocabulary (used in profile.yml & `when:`)
+#    Every profile field also accepts "unsure" (which always matches = fail safe).
+# ---------------------------------------------------------------------------
+profile_vocab:
+  jurisdictions:
+    - AU-Cth
+    - AU-NSW
+    - AU-VIC
+    - AU-QLD
+    - AU-WA
+    - AU-SA
+    - AU-TAS
+    - AU-ACT
+    - AU-NT
+    - EU
+    - US
+
+  entity_types:
+    - private-business
+    - charity-nfp
+    - commonwealth-nce
+    - commonwealth-gbe
+    - state-territory-gov
+    - local-gov
+    - university
+    - sole-trader
+
+  turnover_bands:
+    - under-3m       # <= A$3M (or < A$3M; Privacy Act small-business tier unless carved in)
+    - 3m-to-50m
+    - over-50m
+
+  sectors:
+    - communications
+    - data-storage
+    - defence-industry
+    - energy
+    - financial-services
+    - food-grocery
+    - healthcare
+    - higher-ed-research
+    - space
+    - transport-freight
+    - water-sewerage
+    - dangerous-goods
+    - engineering-manufacturing
+    - legal-accounting-advisory
+    - real-estate
+    - retail-hospitality
+    - saas-online-platform
+    - other
+
+  safety_flags:
+    - general-icu          # Healthcare facility with a general ICU (SOCI trigger)
+    - ot-scada             # Operational technology / SCADA / ICS
+    - major-hazard         # Major hazard facility / Schedule 15 hazardous chemicals
+    - medical-devices
+    - life-safety-ops      # Any operation where downtime risks physical harm
+
+  stack_tags:
+    - php
+    - dotnet-iis
+    - cisco-asa-ftd
+    - wordpress-cms
+    - citrix-netscaler
+    - public-web-apps
+
+  it_models:
+    - internal-it
+    - msp
+    - hybrid
+
+  ai_surfaces:
+    - sanctioned-assistant
+    - shadow-or-exec-ai
+    - embedded-saas-ai
+    - customer-chatbot
+    - builds-llm-rag
+    - builds-agents
+    - trains-or-finetunes
+
+  data_classes:
+    - personal
+    - health
+    - financial-credit
+    - tfn
+    - trades-personal-info
+    - children
+    - localised-regulated
+
+  supply_chain_roles:
+    - commonwealth-contractor
+    - state-govt-contractor
+    - soci-supplier
+    - apra-material-provider
+    - enterprise-supplier
+    - oss-maintainer

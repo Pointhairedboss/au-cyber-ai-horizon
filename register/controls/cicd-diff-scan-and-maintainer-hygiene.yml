@@ -3,6 +3,7 @@ title: Automate PR diff scanning & harden maintainer/CI supply chain
 domain: controls
 tracks:
 - cyber
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -15,7 +16,10 @@ target_date: null
 horizon: 180
 date_label: Days 60–180
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-09-15
+when:
+  has_code_repos: true
 summary: Code scanning does not protect against stolen maintainer tokens or poisoned CI workflows.
 action: Wire `--diff` scans (with SARIF on private repos; never via `pull_request_target` on untrusted
   forks), enforce FIDO2 2FA on code/package accounts, migrate to OIDC Trusted Publishing, pin GitHub Actions
@@ -23,3 +27,5 @@ action: Wire `--diff` scans (with SARIF on private repos; never via `pull_reques
 sources:
 - label: Code Security Plan, Sections 5 & 7 (code-security-plan.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

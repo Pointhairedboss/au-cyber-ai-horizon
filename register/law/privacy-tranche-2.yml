@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: pending-law
 status: watch
 confidence: proposed
 audience:
@@ -17,7 +18,26 @@ target_date: null
 horizon: 360
 date_label: Not yet introduced
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  any_of:
+  - entity_type:
+    - commonwealth-nce
+    - commonwealth-gbe
+  - turnover_band:
+    - 3m-to-50m
+    - over-50m
+  - sectors:
+    - healthcare
+  - data_classes:
+    - health
+    - financial-credit
+    - tfn
+    - trades-personal-info
+  - supply_chain_roles:
+    - commonwealth-contractor
+  - aml_ctf_reporting_entity: true
 summary: Exposure draft of the Privacy Amendment (Personal Data Protection) Bill 2026 released 31 August
   2026 (not yet introduced). Proposals include tightening NDB notification toward 72 hours, a fair-and-reasonable
   test, and controller/processor distinctions.
@@ -26,3 +46,5 @@ action: Design internal incident-triage playbooks and vendor breach SLAs (≤ 24
 sources:
 - label: Attorney-General's Department exposure draft, 31 Aug 2026 (ag.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

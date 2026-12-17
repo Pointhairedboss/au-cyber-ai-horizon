@@ -3,6 +3,7 @@ title: Enforce least privilege, JML offboarding & 5-zone segmentation
 domain: controls
 tracks:
 - cyber
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -16,6 +17,7 @@ target_date: null
 horizon: 180
 date_label: Days 15–180
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
 summary: Limits the blast radius of a single compromised account or phished workstation and prepares shared
   folders before enabling enterprise AI assistants.
@@ -27,3 +29,5 @@ sources:
 - label: Infrastructure Security Plan, Section 3 (cyber/infrastructure-plan.md); ASD Essentials series
     (Oct 2026) (cyber.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

@@ -3,6 +3,7 @@ title: EU AI Act Annex I (embedded high-risk AI) deadline
 domain: law
 tracks:
 - ai-governance
+decay_profile: dated-milestone
 status: watch
 confidence: confirmed
 audience:
@@ -17,7 +18,11 @@ target_date: 2028-08-02
 horizon: null
 date_label: null
 added_in: v2026.12.1
+last_verified: &id001 2026-12-17
 review_by: 2027-12-01
+when:
+  jurisdictions:
+  - EU
 summary: Under Regulation (EU) 2026/1744 (Digital Omnibus on AI), compliance for Annex I embedded high-risk
   AI systems applies from 2 August 2028 (following Annex III on 2 December 2027).
 action: If you place AI-embedded regulated products onto the EU market (or supply components to EU manufacturers),
@@ -25,3 +30,5 @@ action: If you place AI-embedded regulated products onto the EU market (or suppl
 sources:
 - label: Regulation (EU) 2026/1744, Digital Omnibus on AI (europa.eu)
   url: null
+  url_status: domain-only
+  verified_at: *id001

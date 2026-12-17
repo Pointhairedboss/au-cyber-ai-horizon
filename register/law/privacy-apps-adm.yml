@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -18,7 +19,26 @@ target_date: 2026-12-10
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
+when:
+  any_of:
+  - entity_type:
+    - commonwealth-nce
+    - commonwealth-gbe
+  - turnover_band:
+    - 3m-to-50m
+    - over-50m
+  - sectors:
+    - healthcare
+  - data_classes:
+    - health
+    - financial-credit
+    - tfn
+    - trades-personal-info
+  - supply_chain_roles:
+    - commonwealth-contractor
+  - aml_ctf_reporting_entity: true
 summary: Automated decision-making (ADM) privacy-policy disclosure rules under the Privacy and Other Legislation
   Amendment Act 2024 (Cth) (No. 128) commenced on 10 December 2026 for APP entities (Commonwealth agencies,
   private organisations over A$3M turnover, and specified smaller carve-ins regardless of turnover).
@@ -27,3 +47,5 @@ action: Confirm with legal counsel whether your organisation is an APP entity an
 sources:
 - label: Privacy and Other Legislation Amendment Act 2024 (Cth), No. 128; OAIC (oaic.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

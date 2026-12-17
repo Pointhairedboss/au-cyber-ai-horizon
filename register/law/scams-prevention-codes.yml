@@ -3,6 +3,7 @@ title: Scams Prevention Framework substantive sector codes commence
 domain: law
 tracks:
 - cyber
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -17,7 +18,15 @@ target_date: 2027-03-31
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-04-14
+when:
+  any_of:
+  - sectors:
+    - financial-services
+    - communications
+    - saas-online-platform
+  - apra_regulated: true
 summary: Substantive obligations and regulated-sector codes under the Scams Prevention Framework Act 2025
   (Cth) (No. 15) take effect across designated sectors (enforced by ACCC, ASIC, and ACMA).
 action: If you operate in a designated sector (or supply one), verify anti-scam governance, reporting,
@@ -25,3 +34,5 @@ action: If you operate in a designated sector (or supply one), verify anti-scam 
 sources:
 - label: Scams Prevention Framework Act 2025 (Cth), No. 15 (treasury.gov.au; asic.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

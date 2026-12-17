@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -16,6 +17,7 @@ target_date: 2027-03-24
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-31
 summary: Key early-2027 Senate sitting gate. The government targeted early 2027 to introduce mandatory
   frontier-AI developer legislation announced on 10 November 2026.
@@ -24,3 +26,5 @@ action: Review whether a bill (or a fast-lane AI incident-reporting / framework 
 sources:
 - label: PM&C Parliamentary Sittings 2027 (pmc.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001

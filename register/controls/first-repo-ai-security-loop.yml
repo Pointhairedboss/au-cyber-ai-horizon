@@ -3,6 +3,7 @@ title: Run the 6-stage sandboxed AI security loop on one boundary repo
 domain: controls
 tracks:
 - cyber
+decay_profile: tool-program
 status: active
 confidence: confirmed
 audience:
@@ -15,7 +16,10 @@ target_date: null
 horizon: 90
 date_label: Days 15–90
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-06-15
+when:
+  has_code_repos: true
 summary: Proves the end-to-end scan-to-patch workflow on one high-impact repository with a named human
   reviewer before scaling across a whole organisation.
 action: Pick 1 internet-facing or widely depended-on repo; secret-scan it; generate and human-review `threatmodel.md`;
@@ -24,3 +28,5 @@ action: Pick 1 internet-facing or widely depended-on repo; secret-scan it; gener
 sources:
 - label: Code Security Plan, Sections 4 & 6 (code-security-plan.md)
   url: null
+  url_status: domain-only
+  verified_at: *id001

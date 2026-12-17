@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -16,7 +17,14 @@ target_date: 2027-07-01
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-07-15
+when:
+  any_of:
+  - jurisdictions:
+    - AU-SA
+  - jurisdictions:
+    - AU-Cth
 summary: Parliament's Winter sittings conclude (leaving only narrow Spring windows before year-end), and
   South Australia's Royal Commission into AI is scheduled to report.
 action: Re-score the December 2027 frontier-AI commencement forecast and review any SA Royal Commission
@@ -24,3 +32,5 @@ action: Re-score the December 2027 frontier-AI commencement forecast and review 
 sources:
 - label: PM&C Parliamentary Sittings 2027 (pmc.gov.au); SA Royal Commission into AI
   url: null
+  url_status: domain-only
+  verified_at: *id001

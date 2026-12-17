@@ -1,0 +1,54 @@
+# Example Organisation Profile (copy to profile.yml in your PRIVATE repo)
+#
+# Run:
+#   python scripts/build_profile.py profile.example.yml --out out/
+#
+# Fail-safe rule: set ANY field to "unsure" (or include "unsure" in a list)
+# and the generator will INCLUDE potentially applicable rules instead of
+# silently dropping them. Never commit sensitive org details to a public repo
+# (out/ is gitignored by default).
+#
+# Allowed values are defined in ontology.yml.
+
+organisation:
+  name: "Example Australian Mid-Market Co"
+  date: 2026-12-17
+
+# 1. Which tracks do you want?
+tracks: [cyber, ai-governance]
+
+# 2. Where do you operate or serve regulated customers?
+jurisdictions: [AU-Cth, AU-NSW, AU-WA]
+
+# 3. Entity type, scale, and listing/licensing
+entity_type: private-business
+turnover_band: 3m-to-50m          # under-3m | 3m-to-50m | over-50m | unsure
+asx_listed_or_afsl: false         # true | false | unsure
+apra_regulated: false             # true | false | unsure
+aml_ctf_reporting_entity: false   # true | false | unsure
+soci_designated_asset: unsure     # true | false | unsure (unsure = include SOCI items!)
+
+# 4. Sector(s)
+sectors: [engineering-manufacturing, saas-online-platform]
+
+# 5. Physical & operational safety flags (empty [] if none)
+safety_flags: [ot-scada]
+
+# 6. Technology & delivery
+has_code_repos: true              # true | false | unsure
+stack_tags: [dotnet-iis, public-web-apps]
+it_model: hybrid                  # internal-it | msp | hybrid | unsure
+
+# 7. AI surfaces currently in use or planned in the next 12 months
+ai_surfaces:
+  - sanctioned-assistant
+  - shadow-or-exec-ai
+  - embedded-saas-ai
+  - customer-chatbot
+  - builds-llm-rag
+
+# 8. Data classes handled
+data_classes: [personal]
+
+# 9. Supply-chain & external roles
+supply_chain_roles: [state-govt-contractor, enterprise-supplier]

@@ -3,6 +3,7 @@ title: PHP2Shell critical unauthenticated RCE (CVE-2026-109618 / 109619)
 domain: incidents
 tracks:
 - cyber
+decay_profile: cve-flash
 status: active
 confidence: confirmed
 audience:
@@ -18,7 +19,12 @@ target_date: null
 horizon: 14
 date_label: Patched 21 Oct 2026
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
+when:
+  stack_tags:
+  - php
+  - wordpress-cms
 summary: Two CVSS v4.0 9.2 unauthenticated RCE flaws in the core PHP engine (active exploitation reported
   prior to disclosure) executing before application code or CMS plugins (WordPress, Drupal, Laravel, MediaWiki)
   run.
@@ -27,3 +33,5 @@ action: Confirm every PHP server, cPanel host, and Docker base image (`FROM php:
 sources:
 - label: PHP Group / NVD / Datadog / watchTowr advisories (php.net; nist.gov; datadoghq.com)
   url: null
+  url_status: domain-only
+  verified_at: *id001

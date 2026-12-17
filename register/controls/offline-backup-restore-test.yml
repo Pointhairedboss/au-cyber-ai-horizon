@@ -3,6 +3,7 @@ title: Test one offline backup restore & register for ASD alerts
 domain: controls
 tracks:
 - cyber
+decay_profile: evergreen-control
 status: active
 confidence: confirmed
 audience:
@@ -16,6 +17,7 @@ target_date: null
 horizon: 14
 date_label: Days 1–14
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-03-17
 summary: Automated backup-success emails do not verify recoverability, and email/chat may be unavailable
   during an active incident.
@@ -25,3 +27,5 @@ action: Restore a real sample of identity (e.g., Active Directory) and your core
 sources:
 - label: ASD Cyber Security Partnership Program (cyber.gov.au); infrastructure-plan.md
   url: null
+  url_status: domain-only
+  verified_at: *id001

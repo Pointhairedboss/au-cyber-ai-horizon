@@ -9,7 +9,7 @@
 **AU Cyber & AI Horizon** is an open, versioned, rolling-window analysis and action kit for Australian organisations, boards, IT teams, engineers, and open-source maintainers. Every tagged release (`vYYYY.MM[.P]`) freezes a stable, citable point-in-time snapshot across **90, 180, and 360-day horizons** covering **law, incidents, AI, and controls**, forked at the top level into two mirrored tracks sharing one register and one regulatory review.
 
 > [!TIP]
-> - **Citing in a board pack?** Use the latest pinned [GitHub Release](https://github.com/Pointhairedboss/au-cyber-ai-horizon/releases/latest) *(e.g., `v2026.12.2`)* — release tags never move.
+> - **Citing in a board pack?** Use the latest pinned [GitHub Release](https://github.com/Pointhairedboss/au-cyber-ai-horizon/releases/latest) *(e.g., `v2026.12.3`)* — release tags never move.
 > - **Adapting privately for your organisation?** Click **Use this template → Create a new repository → Private** *(GitHub does not allow private forks of public repos; using this repo as a template gives you a private copy immediately)*.
 > - **Want update alerts without noise?** Click **Watch → Custom → Releases** to be notified only when a new version is published.
 
@@ -28,8 +28,10 @@
 
 | Document | Purpose |
 | :--- | :--- |
-| [HORIZON.md](./HORIZON.md) | **Unified 90 / 180 / 360-day map** combining both tracks (plus [horizon/delta.md](./horizon/delta.md) showing what changed since the prior release). |
+| [HORIZON.md](./HORIZON.md) | **Unified 90 / 180 / 360-day map** combining both tracks (plus [horizon/delta.md](./horizon/delta.md) and [horizon/health.md](./horizon/health.md) for freshness & URL coverage). |
 | [review-regulatory-outlook.md](./review-regulatory-outlook.md) | **Shared 56-citation review** of the December 2026 cyber wave, Australian legislative commencement lags, falsifiable forecast (`~3:1` subjective odds), institutional fragmentation, and anti-capture guardrails. |
+| [ontology.yml](./ontology.yml) & [methodology/](./methodology/README.md) | **Flat controlled vocabulary, ADSR decay profiles & externalised rules** — lifecycle curves, URL verification rubric, `when:` fail-safe semantics, [bet protocol](./methodology/bet-protocol.md), and [refresh runbook](./methodology/refresh-runbook.md). |
+| [profile.example.yml](./profile.example.yml) & [overlays/](./overlays/README.md) | **Tailored scoping generator** — copy `profile.example.yml` to `profile.yml` (gitignored) and run `python scripts/build_profile.py profile.yml --out out/` to produce a custom kit with *"why included"* traces and a *"filtered out — confirm with counsel"* appendix. |
 
 ---
 

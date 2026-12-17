@@ -4,6 +4,7 @@ domain: law
 tracks:
 - cyber
 - ai-governance
+decay_profile: dated-milestone
 status: active
 confidence: confirmed
 audience:
@@ -16,7 +17,15 @@ target_date: 2027-01-16
 horizon: null
 date_label: null
 added_in: v2026.12
+last_verified: &id001 2026-12-17
 review_by: 2027-02-01
+when:
+  any_of:
+  - sectors:
+    - saas-online-platform
+    - communications
+  - ai_surfaces:
+    - customer-chatbot
 summary: Kathryn King commences a 12-month term as acting eSafety Commissioner (succeeding Julie Inman
   Grant) while the government conducts a governance review — covering the full transition year before
   Digital Duty of Care Schedule 2.
@@ -25,3 +34,5 @@ action: Track public terms of reference for the review and any timeline publishe
 sources:
 - label: Minister for Communications announcement (infrastructure.gov.au)
   url: null
+  url_status: domain-only
+  verified_at: *id001
