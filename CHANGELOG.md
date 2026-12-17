@@ -3,7 +3,27 @@
 All notable releases are tagged using calendar versioning (`vYYYY.MM`, with `vYYYY.MM.P` for structural/minor additions, corrections, or out-of-band urgent updates). Published tags are never moved.
 
 - **Scheduled cadence:** Quarterly (March, June, September, December), aligned with Board/ARC cycles.
-- **Out-of-band releases:** Strictly for major operational shifts (e.g., actively exploited critical engine-level CVE, statute commencing or altering a reporting clock, or major defensive-program change).
+- **Out-of-band releases:** Reserved for material shifts that change recommended controls, governance scope, or major active-exploitation waves *(monitor individual active CVEs continuously via `cyber.gov.au` / ASD alerts rather than waiting for quarterly tags)*.
+
+---
+
+## [v2026.12.2] — 2026-12-17
+
+Targeted accuracy and cadence updates surfaced by a post-release reality check *(see [horizon/delta.md](./horizon/delta.md) for the register diff since `v2026.12.1`)*.
+
+### Cyber Defense (`cyber/`)
+- Added `register/incidents/cisco-asa-ftd-rce.yml` covering **CVE-2026-131524** (CVSS 10.0, actively exploited unauthenticated root RCE on Cisco Secure Firewall ASA/FTD VPN web server; ACSC Critical alert 17 Dec 2026), bringing the register to **49** unique items.
+- Enriched `register/incidents/aspnet-iis-edge-targeting.yml` with the named December 2026 ACSC Critical CVEs: **CVE-2026-142748** ("NemesIIS", .NET/ASP.NET, 10 Dec) and **CVE-2026-145705** ("IIS2Bleed") / **CVE-2026-105519** (IIS/`HTTP.sys`, 11 Dec).
+- Added a pointer in [cyber/infrastructure-plan.md](./cyber/infrastructure-plan.md) and `register/controls/least-privilege-and-segmentation.yml` to ASD's **Essentials series** *(released October 2026: Enterprise IT, OT, and Cloud, coexisting with the Essential Eight during transition)*.
+- Updated [cyber/board-paper.md](./cyber/board-paper.md) Priority 2 and source notes accordingly.
+
+### AI Governance (`ai-governance/`)
+- Clarified in [ai-governance/ai-adoption-plan.md](./ai-governance/ai-adoption-plan.md), [ai-governance/board-paper.md](./ai-governance/board-paper.md), and `register/law/digital-duty-of-care-sch2.yml` that the *Digital Duty of Care Act 2026* contains **no automatic small-business exemption** (the statutory test is *low-risk*, and the Minister must seek and consider eSafety Commissioner advice before making rules).
+- Pulled `digital-duty-of-care-sch2.yml`'s `review_by` forward from `2027-06-15` to `2027-03-25`.
+
+### Cadence
+- Shifted `next_scheduled_review` in [register/meta.yml](./register/meta.yml) from `2027-03-17` to **`2027-03-25`** so `v2027.03` captures the `22–24 March 2027` Autumn parliamentary sitting week and `24 March` Senate two-thirds cut-off instead of landing 7 days beforehand.
+- Clarified above that individual active CVEs should be tracked continuously via `cyber.gov.au` rather than relying on quarterly snapshot tags.
 
 ---
 

@@ -1,5 +1,5 @@
 id: aspnet-iis-edge-targeting
-title: Active targeting of ASP.NET / IIS and internet-facing edge systems
+title: Active targeting of ASP.NET / IIS (CVE-2026-142748, 145705) & edge systems
 domain: incidents
 tracks:
 - cyber
@@ -16,13 +16,18 @@ jurisdiction: AU / Global
 plan_ref: cyber/infrastructure-plan.md#2-priority-checks-first-14-days
 target_date: null
 horizon: 14
-date_label: Dec 2026 wave
+date_label: ACSC Critical 10–11 Dec 2026
 added_in: v2026.12
-review_by: 2027-03-17
-summary: Concurrent December 2026 enterprise intrusions in Australia included active targeting of Microsoft
-  ASP.NET / IIS web stacks alongside VPN gateways, firewalls, and CMS plugins.
-action: Verify current patches on ASP.NET / IIS servers, VPN gateways, firewalls, and CMS plugins; retire
-  unauthenticated legacy portals and close exposed RDP, SMB, and SSH ports.
+review_by: 2027-03-25
+summary: Concurrent December 2026 enterprise intrusions in Australia included critical flaws in Microsoft
+  web stacks flagged by ASD/ACSC Critical alerts — CVE-2026-142748 ("NemesIIS", pre-auth RCE on ASP.NET
+  / .NET Framework, 10 Dec 2026) and CVE-2026-145705 ("IIS2Bleed", Windows HTTP.sys unauthenticated
+  information disclosure/memory leak chainable to RCE, alongside CVE-2026-105519, 11 Dec 2026) — plus
+  broader targeting of VPN gateways, firewalls, and CMS plugins.
+action: Apply current Microsoft security updates across all .NET Framework, ASP.NET, and IIS / HTTP.sys
+  servers, plus VPN gateways, firewalls, and CMS plugins; retire unauthenticated legacy portals and
+  close exposed RDP, SMB, and SSH ports.
 sources:
-- label: December 2026 advisories & reporting (microsoft.com; arnnet.com.au; theguardian.com)
+- label: ASD/ACSC Critical alerts, 10–11 Dec 2026 (cyber.gov.au); Microsoft / Talos / Tenable (microsoft.com;
+    talosintelligence.com; tenable.com)
   url: null

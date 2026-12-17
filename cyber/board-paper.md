@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **To** | Board of Directors / Audit & Risk Committee — `[Organisation Name]` |
 | **From** | `[Chief Executive Officer / Chair, Audit & Risk Committee / CIO]` |
-| **Date** | 17 December 2026 *(Snapshot `v2026.12.1` — or `[Meeting Date]`)* |
+| **Date** | 17 December 2026 *(Snapshot `v2026.12.2` — or `[Meeting Date]`)* |
 | **Subject** | **Proposed 12-Month Cybersecurity Uplift & AI-Assisted Defense Posture (2026–2027)** |
 | **Action Required** | **For Decision** — approval of four interim resolutions *(Section 1)* |
 | **Classification** | Board-in-Confidence *(attached guides are built solely from public sources)* |
@@ -40,7 +40,7 @@ The proposed uplift is an **operational surge**, not a compliance-documentation 
 | Priority Area | Concrete Deliverable | Target Window | Est. Cost (`A$`) |
 | :--- | :--- | :---: | :---: |
 | **1. 24/7 Monitoring & Response** | Confirm or expand **24/7 detection & response** (internal SOC or external Managed Detection & Response [MDR]) with pre-authorised host-isolation rules *(plus 24/7 IR retainer/surge cover for on-call teams)*. | Days 1–60 | `[Insert]` |
-| **2. Perimeter Cleanup & Patching** | Patch **PHP2Shell** (`8.5.12` / `8.4.27` / `8.3.36` / `8.2.35`), ASP.NET/IIS, VPNs, and CMS; shut down exposed test/staging servers & legacy portals. | Days 1–30 | `[Insert]` |
+| **2. Perimeter Cleanup & Patching** | Patch **PHP2Shell** (`8.5.12` / `8.4.27` / `8.3.36` / `8.2.35`), **Cisco ASA/FTD** (`CVE-2026-131524`), **ASP.NET/IIS** (`CVE-2026-142748` / `145705`), other VPNs/firewalls, and CMS; shut down exposed test/staging servers & legacy portals. | Days 1–30 | `[Insert]` |
 | **3. Identity, Vishing & RMM Controls** | Phishing-resistant MFA (FIDO2/passkeys) for admins & executives; out-of-band helpdesk reset verification; block unsanctioned RMM & bulk-export tools. | Days 1–30 | `[Insert]` |
 | **4. Continuity & Recovery** | Immutable/offline **3-2-1-1-0** backups with quarterly isolated restore tests; one tabletop + operational downtime drill *(covering applicable statutory and contractual reporting clocks)*. | Days 1–90 | `[Insert]` |
 | **5. AI-Assisted Code Defense *(if building software)*** | Sandboxed threat modelling, deep scanning, and token credits for internally developed/custom software (Attachment B); vendor security checks (Attachment A, Section 4). | Days 15–120 | `[Insert]` |
@@ -74,4 +74,4 @@ Frontier AI labs (OpenAI **Daybreak**, Anthropic **OSS Scanner / Claude Code Sec
 
 ---
 
-*Public source notes (retrieved 16–17 December 2026; full statutory and technical citations in Attachments A & B): **[1]** December 2026 Australian cyber wave (Woolworths ~A\$180M, Australia Post, ARTEX 31-min window; `arnnet.com.au`, `theguardian.com`, `pm.gov.au`, `straitstimes.com`). **[2]** FBI/IC3 Flash Alert (13 Nov 2026) on ARTEX (< 3-hr recon-to-admin; `ic3.gov`). **[3]** PHP2Shell `CVE-2026-109618` / `CVE-2026-109619` (CVSS v4.0 9.2; patched 21 Oct 2026; `php.net`, `nist.gov`, `datadoghq.com`). **[4]** *Cyber Daily* (15 Dec 2026 — `2027 Dataleaks` claiming 43 mostly Australian organisations): https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident; ASD *Annual Cyber Threat Report 2025–26* & OAIC *NDB Report Jan–Jun 2026*. **[5]** OpenAI Daybreak, Anthropic OSS Scanner, Google Gemini Titanium/Fairwind, and ASD *Securing AI Testing Environments* (Nov 2026) — see Attachment B, Sections 1–2 & 8.*
+*Public source notes (retrieved 16–17 December 2026; full statutory and technical citations in Attachments A & B): **[1]** December 2026 Australian cyber wave (Woolworths ~A\$180M, Australia Post, ARTEX 31-min window; `arnnet.com.au`, `theguardian.com`, `pm.gov.au`, `straitstimes.com`). **[2]** FBI/IC3 Flash Alert (13 Nov 2026) on ARTEX (< 3-hr recon-to-admin; `ic3.gov`). **[3]** PHP2Shell `CVE-2026-109618` / `CVE-2026-109619` (CVSS v4.0 9.2; patched 21 Oct 2026; `php.net`, `nist.gov`, `datadoghq.com`). **[4]** *Cyber Daily* (15 Dec 2026 — `2027 Dataleaks` claiming 43 mostly Australian organisations): https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident; ASD *Annual Cyber Threat Report 2025–26*, *Essentials series* (Oct 2026), ACSC Dec 2026 Critical alerts (`CVE-2026-131524`, `142748`, `145705`), & OAIC *NDB Report Jan–Jun 2026*. **[5]** OpenAI Daybreak, Anthropic OSS Scanner, Google Gemini Titanium/Fairwind, and ASD *Securing AI Testing Environments* (Nov 2026) — see Attachment B, Sections 1–2 & 8.*

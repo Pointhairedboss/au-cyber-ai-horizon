@@ -21,7 +21,9 @@ summary: Limits the blast radius of a single compromised account or phished work
   folders before enabling enterprise AI assistants.
 action: Remove local admin rights; restrict bulk exports and USB storage; automate joiner–mover–leaver
   offboarding; audit shared folders prior to AI-assistant rollout; target ASD Essential Eight ML1 (ML2
-  on internet-facing/admin assets); segment Corporate, Core, OT/legacy, Non-prod, and Guest/BYOD networks.
+  on internet-facing/admin assets) and begin mapping controls to ASD's October 2026 Essentials series
+  (Enterprise IT, OT, and Cloud); segment Corporate, Core, OT/legacy, Non-prod, and Guest/BYOD networks.
 sources:
-- label: Infrastructure Security Plan, Section 3 (infrastructure-plan.md)
+- label: Infrastructure Security Plan, Section 3 (cyber/infrastructure-plan.md); ASD Essentials series
+    (Oct 2026) (cyber.gov.au)
   url: null
