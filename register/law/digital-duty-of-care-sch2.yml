@@ -20,13 +20,16 @@ target_date: 2027-12-02
 horizon: null
 date_label: null
 added_in: v2026.12
-review_by: 2027-06-15
-summary: Schedule 2 of Australia's Online Safety Amendment (Digital Duty of Care) Act 2026 (No. 117) commences
-  (proactive risk-management duties, written risk assessments, direct private right of action, penalties
-  up to A$109.2M or 5% of global turnover, covering generative-AI services/chatbots) on the same day as
-  the EU AI Act's deferred Annex III high-risk rules (Reg. (EU) 2026/1744).
-action: Assess whether any customer-facing product, chatbot, or online service is captured (and monitor
-  ministerial exemption rules); build written risk-assessment and safety-control evidence early.
+review_by: 2027-03-25
+summary: Schedule 2 of Australia's Online Safety Amendment (Digital Duty of Care) Act 2026 (No. 117)
+  commences (proactive risk-management duties, written risk assessments, direct private right of action,
+  penalties up to A$109.2M or 5% of global turnover, covering generative-AI services/chatbots) on the
+  same day as the EU AI Act's deferred Annex III high-risk rules (Reg. (EU) 2026/1744). The Australian
+  Act contains no automatic small-business exemption — the test is low-risk, and the Minister must seek
+  and consider eSafety Commissioner advice before making exemption rules.
+action: Assess whether any customer-facing product, chatbot, or interactive online service is captured.
+  Do not assume a small-business exemption will arrive in time — begin lightweight written risk-assessment
+  and safety-control evidence early while tracking ministerial exemption rules (next check at v2027.03).
 sources:
 - label: Online Safety Amendment (Digital Duty of Care) Act 2026 (Cth), No. 117 (infrastructure.gov.au);
     Reg. (EU) 2026/1744 (europa.eu)

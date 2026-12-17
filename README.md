@@ -9,7 +9,7 @@
 **AU Cyber & AI Horizon** is an open, versioned, rolling-window analysis and action kit for Australian organisations, boards, IT teams, engineers, and open-source maintainers. Every tagged release (`vYYYY.MM[.P]`) freezes a stable, citable point-in-time snapshot across **90, 180, and 360-day horizons** covering **law, incidents, AI, and controls**, forked at the top level into two mirrored tracks sharing one register and one regulatory review.
 
 > [!TIP]
-> - **Citing in a board pack?** Use the latest pinned [GitHub Release](https://github.com/Pointhairedboss/au-cyber-ai-horizon/releases/latest) *(e.g., `v2026.12.1`)* — release tags never move.
+> - **Citing in a board pack?** Use the latest pinned [GitHub Release](https://github.com/Pointhairedboss/au-cyber-ai-horizon/releases/latest) *(e.g., `v2026.12.2`)* — release tags never move.
 > - **Adapting privately for your organisation?** Click **Use this template → Create a new repository → Private** *(GitHub does not allow private forks of public repos; using this repo as a template gives you a private copy immediately)*.
 > - **Want update alerts without noise?** Click **Watch → Custom → Releases** to be notified only when a new version is published.
 
