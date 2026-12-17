@@ -1,0 +1,25 @@
+id: scams-prevention-codes
+title: Scams Prevention Framework substantive sector codes commence
+domain: law
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+delivery:
+- legal
+- internal-it
+jurisdiction: AU-Cth
+plan_ref: review-regulatory-outlook.md#32-the-december-2027-forecast-and-how-it-could-be-wrong
+target_date: 2027-03-31
+horizon: null
+date_label: null
+added_in: v2026.12
+review_by: 2027-04-14
+summary: Substantive obligations and regulated-sector codes under the Scams Prevention Framework Act 2025
+  (Cth) (No. 15) take effect across designated sectors (enforced by ACCC, ASIC, and ACMA).
+action: If you operate in a designated sector (or supply one), verify anti-scam governance, reporting,
+  and customer-verification readiness ahead of commencement.
+sources:
+- label: Scams Prevention Framework Act 2025 (Cth), No. 15 (treasury.gov.au; asic.gov.au)
+  url: null

@@ -1,0 +1,27 @@
+id: soci-cirmp-annual-report
+title: SOCI Act annual Board-approved CIRMP report due
+domain: law
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+delivery:
+- board
+- internal-it
+- legal
+jurisdiction: AU-Cth
+plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+target_date: 2027-09-28
+horizon: null
+date_label: 28 Sep 2027 (30 Jun FY)
+added_in: v2026.12
+review_by: 2027-07-01
+summary: Responsible entities for designated critical-infrastructure asset classes (under the SOCI Act
+  2018, spanning 11 sectors) must submit an annual Board-approved CIRMP compliance report within 90 days
+  after the end of the financial year (28 September for a 30 June FY).
+action: Schedule Q3 Board/ARC review well ahead of 28 September covering all four CIRMP hazard vectors
+  (cyber, physical, personnel, and supply chain).
+sources:
+- label: Security of Critical Infrastructure Act 2018 (Cth), Pt 2A & LIN 23/006 (cisc.gov.au)
+  url: null

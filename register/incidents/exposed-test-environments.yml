@@ -1,0 +1,26 @@
+id: exposed-test-environments
+title: Exposed test/staging environments holding real personal data
+domain: incidents
+status: active
+confidence: confirmed
+audience:
+- all
+- code
+delivery:
+- internal-it
+- msp
+- engineering
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+target_date: null
+horizon: 14
+date_label: Dec 2026 wave
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Unauthorised access to exposed test environments featured prominently in December 2026's Australian
+  breach wave (including Australia Post, affecting ~5M customers plus current/former staff).
+action: Inventory all public-facing IPs and staging servers, move non-production environments off the
+  public internet, and prohibit real customer, employee, or sensitive personal data in test/training environments.
+sources:
+- label: December 2026 Australian breach reporting (theguardian.com; straitstimes.com)
+  url: null

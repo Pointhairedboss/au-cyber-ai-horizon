@@ -1,0 +1,27 @@
+id: vendor-jit-and-breach-slas
+title: Tier top 20 vendors with JIT remote access & breach-notice SLAs
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- internal-it
+- vendor
+- legal
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#4-if-you-buy-software-instead-of-building-it-bridge-to-doc-b
+target_date: null
+horizon: 180
+date_label: Days 60–180 (ongoing)
+added_in: v2026.12
+review_by: 2027-09-15
+summary: Third-party suppliers, SaaS platforms, and web agencies extend your attack surface and must notify
+  you fast enough to meet your own statutory clocks.
+action: Tier your top 20 vendors (HR/payroll, billing, ERP, hosting, managed IT, SaaS); require MFA, ticketed
+  JIT access, embedded-AI disclosure, and ≤ 24-hour breach-notification SLAs (≤ 4–8 hours if facing a
+  12-hour SOCI clock or tight prudential tolerance).
+sources:
+- label: Infrastructure Security Plan, Sections 3 & 4 (infrastructure-plan.md)
+  url: null

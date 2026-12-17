@@ -1,0 +1,41 @@
+name: Incident profile, CVE, or AI tool update
+description: Flag a major vulnerability, exploitation pattern, defensive AI program update, or CLI/residency change.
+title: "[Signal]: "
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not post unpatched vulnerabilities, exploit code, or confidential incident details.** Only share publicly disclosed advisories and clearly distinguish *confirmed* vs. *claimed* facts.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Category
+      options:
+        - Incident profile / critical CVE
+        - AI defensive program / tool / CLI change
+        - AI data residency / inference / guidance
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Confidence level
+      options:
+        - Confirmed (vendor advisory, NVD, ASD/CISA, or victim disclosure)
+        - Claimed (unconfirmed listing or unverified attribution)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & recommended action
+      description: Include affected/fixed versions (for CVEs), CLI flag changes, or what organisations should check in the next 14–90 days.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public advisory or documentation link(s)
+    validations:
+      required: true

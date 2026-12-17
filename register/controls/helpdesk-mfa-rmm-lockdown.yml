@@ -1,0 +1,25 @@
+id: helpdesk-mfa-rmm-lockdown
+title: Lock down helpdesk resets, phishing-resistant MFA, RMM & OAuth
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- all
+delivery:
+- internal-it
+- msp
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+target_date: null
+horizon: 14
+date_label: Days 1–14
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Closes the highest-frequency credential and social-engineering entry points with minimal new
+  software spend.
+action: Require out-of-band verification for MFA/password resets; roll out FIDO2 keys or passkeys for
+  admins, executives, VPN, email, and HR/finance; block unsanctioned RMM tools; disable always-on vendor
+  VPNs and self-service OAuth app consent.
+sources:
+- label: Infrastructure Security Plan, Section 2 (infrastructure-plan.md)
+  url: null

@@ -1,0 +1,25 @@
+id: least-privilege-and-segmentation
+title: Enforce least privilege, JML offboarding & 5-zone segmentation
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- all
+delivery:
+- internal-it
+- msp
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#3-the-90-day-to-12-month-operational-uplift
+target_date: null
+horizon: 180
+date_label: Days 15–180
+added_in: v2026.12
+review_by: 2027-06-15
+summary: Limits the blast radius of a single compromised account or phished workstation and prepares shared
+  folders before enabling enterprise AI assistants.
+action: Remove local admin rights; restrict bulk exports and USB storage; automate joiner–mover–leaver
+  offboarding; audit shared folders prior to AI-assistant rollout; target ASD Essential Eight ML1 (ML2
+  on internet-facing/admin assets); segment Corporate, Core, OT/legacy, Non-prod, and Guest/BYOD networks.
+sources:
+- label: Infrastructure Security Plan, Section 3 (infrastructure-plan.md)
+  url: null

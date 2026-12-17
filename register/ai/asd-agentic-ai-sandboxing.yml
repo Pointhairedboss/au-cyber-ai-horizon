@@ -1,0 +1,27 @@
+id: asd-agentic-ai-sandboxing
+title: ASD/ACSC guidance on securing AI testing environments & agentic harnesses
+domain: ai
+status: active
+confidence: confirmed
+audience:
+- code
+- all
+delivery:
+- engineering
+- internal-it
+jurisdiction: AU / Five Eyes
+plan_ref: code-security-plan.md#2-step-0--mandatory-sandbox--safety-pre-flight
+target_date: null
+horizon: 90
+date_label: Published Sep–Dec 2026
+added_in: v2026.12
+review_by: 2027-06-15
+summary: ASD/ACSC's Securing AI Testing Environments (Nov 2026), Agentic AI Harnesses (Sep 2026), and
+  updated Careful Adoption of Agentic AI Services (Dec 2026) emphasise independent infrastructure containment
+  rather than relying on prompts or model safeguards alone.
+action: Run any reduced-refusal security agent inside a disposable container/VM with dropped capabilities,
+  read-only repo mount during discovery, no mounted SSH/cloud keys, short-lived revocable tokens, and
+  egress restricted solely to the model API.
+sources:
+- label: ASD/ACSC & CISA agentic AI guidance, Sep–Dec 2026 (cyber.gov.au; cisa.gov)
+  url: null

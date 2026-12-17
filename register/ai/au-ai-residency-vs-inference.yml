@@ -1,0 +1,29 @@
+id: au-ai-residency-vs-inference
+title: Australian data residency vs. overseas model inference
+domain: ai
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+- code
+delivery:
+- legal
+- internal-it
+- engineering
+jurisdiction: AU
+plan_ref: code-security-plan.md#11-step-by-step-applying-to-openai-daybreak-and-subsidised-credits
+target_date: null
+horizon: 90
+date_label: Verify per platform
+added_in: v2026.12
+review_by: 2027-06-15
+summary: Storage at rest in Australia does not automatically guarantee in-country model inference (for
+  example, OpenAI stores at rest in AU for eligible Enterprise/Edu/API workspaces while inference runs
+  overseas). Check whether SaaS vendors have enabled embedded AI features that send data offshore.
+action: Keep scanned repositories strictly code-only (scrubbed of secrets and real personal/regulated
+  records), use AU-inference endpoints (such as Amazon Bedrock AU or Azure OpenAI Australia East) where
+  localisation applies, and question SaaS vendors on embedded AI.
+sources:
+- label: OpenAI AU data residency documentation (openai.com); vendor residency disclosures
+  url: null

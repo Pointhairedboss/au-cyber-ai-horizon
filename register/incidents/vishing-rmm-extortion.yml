@@ -1,0 +1,30 @@
+id: vishing-rmm-extortion
+title: Helpdesk vishing, RMM abuse & data-theft extortion wave
+domain: incidents
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- internal-it
+- msp
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+target_date: null
+horizon: 14
+date_label: Dec 2026 wave
+added_in: v2026.12
+review_by: 2027-03-17
+summary: 'Confirmed pattern across ASD FY25–26 reporting and late-2026 extortion campaigns: phone social
+  engineering (vishing) targeting helpdesk MFA resets, abuse of legitimate RMM tools (AnyDesk, Quick Assist,
+  Zoho Assist, TeamViewer, ScreenConnect, RustDesk) and bulk transfer tools (Rclone, WinSCP), prioritising
+  data theft over encryption. Separately, the `2027 Dataleaks` site claimed 43 mostly Australian victims
+  (note: *claimed* count; individual disclosures vary).'
+action: Enforce out-of-band callback/video verification for every password or MFA reset (including after-hours/MSP
+  desks), keep one approved RMM tool and block the rest, and restrict bulk exports.
+sources:
+- label: Cyber Daily, 15 Dec 2026 (2027 Dataleaks claiming 43 mostly AU orgs)
+  url: https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident
+- label: ASD Annual Cyber Threat Report 2025–26 (asd.gov.au; cyber.gov.au)
+  url: null

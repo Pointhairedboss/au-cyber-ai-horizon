@@ -1,0 +1,27 @@
+id: soc-mdr-24x7-coverage
+title: Establish 24/7 detection & response (internal SOC or MDR)
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- all
+- board
+delivery:
+- internal-it
+- msp
+- vendor
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#3-the-90-day-to-12-month-operational-uplift
+target_date: null
+horizon: 90
+date_label: Days 1–60
+added_in: v2026.12
+review_by: 2027-06-15
+summary: Under-3-hour intrusion chains frequently strike outside business hours; target ≥ 95% server and
+  endpoint monitoring coverage.
+action: Confirm or establish 24/7 monitoring (internal SOC with sustainable on-call/surge cover, or external
+  MDR) with pre-authorised host-isolation rules (separating corporate PCs from safety-critical systems)
+  and a verified 24/7 IR retainer/insurer panel.
+sources:
+- label: Infrastructure Security Plan, Section 3 (infrastructure-plan.md)
+  url: null

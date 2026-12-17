@@ -1,0 +1,23 @@
+id: autumn-senate-cutoff
+title: Autumn Senate two-thirds cut-off
+domain: law
+status: active
+confidence: confirmed
+audience:
+- board
+delivery:
+- legal
+jurisdiction: AU-Cth
+plan_ref: review-regulatory-outlook.md#7-accountability-checkpoints-20272028
+target_date: 2027-03-24
+horizon: null
+date_label: null
+added_in: v2026.12
+review_by: 2027-03-31
+summary: Key early-2027 Senate sitting gate. The government targeted early 2027 to introduce mandatory
+  frontier-AI developer legislation announced on 10 November 2026.
+action: Review whether a bill (or a fast-lane AI incident-reporting / framework schedule) has been introduced
+  with explicit thresholds, and adjust the regulatory outlook.
+sources:
+- label: PM&C Parliamentary Sittings 2027 (pmc.gov.au)
+  url: null

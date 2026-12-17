@@ -1,0 +1,43 @@
+name: Regulatory, statutory, or deadline update
+description: Report a new Act, commencement date, parliamentary milestone, prudential rule, or state/territory change.
+title: "[Law]: "
+labels: ["law", "triage"]
+body:
+  - type: input
+    id: instrument
+    attributes:
+      label: Act, standard, or regulator
+      placeholder: "e.g., Privacy Act 1988 (Cth), APRA CPS 230, WA PRIS Act 2024"
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction & effective date (if known)
+      placeholder: "e.g., AU-Cth — commences 2 December 2027"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status / confidence
+      options:
+        - Confirmed (enacted / published date)
+        - Proposed (bill / exposure draft / consultation)
+        - Forecast / milestone check
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What changed and who is covered?
+      description: Note breadth of application (turnover thresholds, sectors, public vs. private) and what organisations should do.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public source URL(s) or official citation
+      placeholder: "e.g., https://www.legislation.gov.au/..."
+    validations:
+      required: true

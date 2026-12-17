@@ -1,0 +1,24 @@
+id: first-repo-ai-security-loop
+title: Run the 6-stage sandboxed AI security loop on one boundary repo
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- code
+delivery:
+- engineering
+jurisdiction: Global
+plan_ref: code-security-plan.md#4-the-6-stage-end-to-end-defensive-workflow
+target_date: null
+horizon: 90
+date_label: Days 15–90
+added_in: v2026.12
+review_by: 2027-06-15
+summary: Proves the end-to-end scan-to-patch workflow on one high-impact repository with a named human
+  reviewer before scaling across a whole organisation.
+action: Pick 1 internet-facing or widely depended-on repo; secret-scan it; generate and human-review `threatmodel.md`;
+  run a sandboxed deep scan; merge with existing SAST; validate findings; patch privately (GitHub Private
+  Security Advisory for public OSS) and review the hardening report.
+sources:
+- label: Code Security Plan, Sections 4 & 6 (code-security-plan.md)
+  url: null

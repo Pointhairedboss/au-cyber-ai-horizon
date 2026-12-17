@@ -1,0 +1,24 @@
+id: board-surge-and-isolation-authority
+title: Approve 12-month security budget surge & standing isolation authority
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- board
+delivery:
+- board
+jurisdiction: AU
+plan_ref: board-paper.md
+target_date: null
+horizon: 14
+date_label: Days 1–14
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Pre-authorise operational action before an incident hits so leadership is not debating downtime
+  or emergency spend during a 31-minute exploit window.
+action: 'Adapt and table `board-paper.md`: ring-fenced up-to-2× 12-month surge for operational controls,
+  standing written authority to take exposed non-safety-critical portals offline, a 14-day baseline review,
+  and quarterly 6-metric ARC oversight.'
+sources:
+- label: Board & ARC Cover Paper (board-paper.md)
+  url: null

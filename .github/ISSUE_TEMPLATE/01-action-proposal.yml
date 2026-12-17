@@ -1,0 +1,46 @@
+name: Propose a new or revised action
+description: Suggest adding, changing, or retiring a control or recommendation in the 90/180/360-day kit.
+title: "[Action]: "
+labels: ["controls", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No Git knowledge required. Please share **public information only** — never post active incidents, unpatched flaws, or confidential material.
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Primary audience
+      options:
+        - All organisations (infrastructure / operations)
+        - Boards, Executives & ARC
+        - Engineering teams & OSS maintainers (code/repos)
+        - Multiple / all of the above
+    validations:
+      required: true
+  - type: dropdown
+    id: horizon
+    attributes:
+      label: Suggested horizon
+      options:
+        - Immediate (≤ 14 days)
+        - 0–90 days (Act)
+        - 91–180 days (Prepare)
+        - 181–360 days (Plan & Budget)
+        - Watchlist / Retire existing item
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: Describe the concrete action or change, assuming internal IT is primary (MSP optional) and keeping it vendor-neutral.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why does this matter for someone starting tomorrow?
+      description: Cite public sources, standards, or practical operational reasoning.
+    validations:
+      required: true

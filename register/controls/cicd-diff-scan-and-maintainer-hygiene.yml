@@ -1,0 +1,23 @@
+id: cicd-diff-scan-and-maintainer-hygiene
+title: Automate PR diff scanning & harden maintainer/CI supply chain
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- code
+delivery:
+- engineering
+jurisdiction: Global
+plan_ref: code-security-plan.md#5-cicd--pull-request-automation
+target_date: null
+horizon: 180
+date_label: Days 60–180
+added_in: v2026.12
+review_by: 2027-09-15
+summary: Code scanning does not protect against stolen maintainer tokens or poisoned CI workflows.
+action: Wire `--diff` scans (with SARIF on private repos; never via `pull_request_target` on untrusted
+  forks), enforce FIDO2 2FA on code/package accounts, migrate to OIDC Trusted Publishing, pin GitHub Actions
+  to 40-char commit SHAs, and enable Private Vulnerability Reporting + `SECURITY.md`.
+sources:
+- label: Code Security Plan, Sections 5 & 7 (code-security-plan.md)
+  url: null

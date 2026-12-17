@@ -1,12 +1,13 @@
-# Baseline Cybersecurity & Infrastructure Uplift Guide (2027)
+# Baseline Cybersecurity & Infrastructure Uplift Plan
 
-**Operational Guide for Australian Executives, Boards & IT Teams** · **Date:** 17 December 2026 · **Audience:** All organisations *(no software development required)* · **Distribution:** Safe to share publicly *(built exclusively from public sources — see References)*
+**Operational Plan for Australian Executives, Boards & IT Teams** · **Snapshot:** `v2026.12` (17 December 2026) · **Audience:** All organisations *(no software development required)* · **Distribution:** Safe to share publicly *(built exclusively from public sources — see References)*
 
 > [!NOTE]
 > **Part of a modular three-document pack:**
 > - **Start here (this document — Doc A):** Universal operational and infrastructure controls for *every* organisation (identity, patching, 24/7 monitoring, backups, and vendors).
-> - **For teams with code or repositories (Doc B):** [AI-Assisted Code Security Manual](./ai-cyber-defense-maintainer-manual.md) — hand this to your engineering lead, open-source maintainers, or external web/software agency.
-> - **For Board sign-off (Cover):** [Board & ARC Cover Paper](./board-pack-cover-ai-cyber-2027.md) *(one-page decision memo with proposed resolutions and budget placeholders)*.
+> - **For teams with code or repositories (Doc B):** [AI-Assisted Code Security Manual](./code-security-plan.md) — hand this to your engineering lead, open-source maintainers, or external web/software agency.
+> - **For Board sign-off (Cover):** [Board & ARC Cover Paper](./board-paper.md) *(one-page decision memo with proposed resolutions and budget placeholders)*.
+> - **Rolling horizon & policy review:** [90/180/360-Day Horizon](./HORIZON.md) · [Regulatory Outlook & Review](./review-regulatory-outlook.md)
 
 ---
 
@@ -56,7 +57,7 @@ Once immediate exposure is closed, direct the 12-month uplift across four durabl
 
 Even if you own zero source-code repositories, you inherit the security of your SaaS vendors, bespoke portal developers, and web agencies.
 
-- **If you build any software in-house** (including a custom customer portal, integration, or internal web app): hand [Doc B: AI-Assisted Code Security Manual](./ai-cyber-defense-maintainer-manual.md) directly to your engineering lead.
+- **If you build any software in-house** (including a custom customer portal, integration, or internal web app): hand [Doc B: AI-Assisted Code Security Manual](./code-security-plan.md) directly to your engineering lead.
 - **If you buy software or use a web agency:** ask your vendor three plain questions alongside their next renewal or security review:
   1. How do you scan your own code and third-party dependencies (such as PHP or open-source libraries), and how quickly do you patch critical engine-level CVEs?
   2. Have you enabled any **embedded AI features** in our product over the past 12 months — are they opt-in/opt-out, where does processing occur (in Australia or overseas), and is our data used for model training?

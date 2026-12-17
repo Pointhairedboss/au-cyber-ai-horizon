@@ -1,0 +1,26 @@
+id: openai-daybreak-codex-security
+title: OpenAI Daybreak (Blue/Red) & @openai/codex-security CLI
+domain: ai
+status: active
+confidence: confirmed
+audience:
+- code
+- board
+delivery:
+- engineering
+- internal-it
+jurisdiction: Global
+plan_ref: code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
+target_date: null
+horizon: 90
+date_label: Open for KYB intake
+added_in: v2026.12
+review_by: 2027-03-17
+summary: OpenAI Daybreak Blue offers vetted individuals and organisations reduced-refusal defensive workflows
+  (KYB/identity verification); Daybreak Red is invitation-only. The `@openai/codex-security` (`cs`) CLI/SDK
+  is open source and supports multiple model backends (`openai`, `openrouter`, `fireworks`, `amazon-bedrock`).
+action: Apply for Daybreak Blue using an organisational entity/ABN to reduce KYB friction, and start immediately
+  with `@openai/codex-security` or standard tooling rather than waiting passively on restricted-tier approval.
+sources:
+- label: OpenAI Daybreak & Codex Security docs (openai.com/daybreak; github.com)
+  url: null

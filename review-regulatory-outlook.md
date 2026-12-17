@@ -1,6 +1,8 @@
 # Governing at Machine Speed: Australia's AI Regulation Gap Through December 2027 — and What to Build in the Meantime
 
-**Policy & Institutional Analysis** · **Date:** 16 December 2026 · **Jurisdiction:** Commonwealth of Australia (with comparative EU, UK, and US benchmarks)
+**Policy & Institutional Review** · **Snapshot:** `v2026.12` (16 December 2026) · **Jurisdiction:** Commonwealth of Australia (with comparative EU, UK, and US benchmarks)
+
+> *Looking for the actionable plan? Start at [README](./README.md) · [90/180/360-Day Horizon](./HORIZON.md) · [Board Paper](./board-paper.md) · [Infrastructure Plan](./infrastructure-plan.md) · [Code Security Plan](./code-security-plan.md).*
 
 > [!IMPORTANT]
 > **Core thesis:** Australia faces a severe **clock mismatch**. Automated, AI-accelerated cyber exploitation has compressed vulnerability-to-intrusion windows to **31 minutes** [1], and a single week of breaches in December 2026 wiped an estimated **A\$180 million** off Woolworths' sales alone [2]. By contrast, Australia's recent digital statutes take **12 to 25 months** *after* Royal Assent to bring substantive obligations into force [3]–[7]. Based on budget, drafting, and parliamentary gates as of 16 December 2026 — and considering recent legislative priors — the estimate roughs out to **roughly 3:1 odds** (subjective, ~75%) that **zero** of the five mandatory frontier-AI developer obligations announced on 10 November 2026 will be legally commenced with live civil penalties by **31 December 2027**. The evidence strongly supports **consolidating fragmented funding and coordination now** into an open, unified **interim mission** pairing an immediate actions group with legislative drafters — **but** it does *not* support collapsing everything into a single, unchecked agency with sweeping permanent powers.

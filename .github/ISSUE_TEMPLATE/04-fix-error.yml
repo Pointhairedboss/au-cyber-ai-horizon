@@ -1,0 +1,24 @@
+name: Fix an error, link, or unclear wording
+description: Report a factual inaccuracy, broken link, outdated version, typo, or narrow single-sector assumption.
+title: "[Fix]: "
+labels: ["triage"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File and section
+      placeholder: "e.g., infrastructure-plan.md — Section 6"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong or unclear, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Public source (if a factual correction)
+    validations:
+      required: false

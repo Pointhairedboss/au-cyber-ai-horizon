@@ -1,0 +1,25 @@
+id: federal-election-window
+title: Next Australian federal election window (institutional form)
+domain: law
+status: watch
+confidence: confirmed
+audience:
+- board
+delivery:
+- board
+- legal
+jurisdiction: AU-Cth
+plan_ref: review-regulatory-outlook.md#51-is-such-an-agency-inevitable
+target_date: null
+horizon: watch
+date_label: Due by May 2028
+added_in: v2026.12
+review_by: 2027-12-01
+summary: The next Australian federal election is due by May 2028 (following eSafety's 12-month governance
+  review due January 2028), which may reshape whether AI oversight lands in a standalone regulator, merged
+  digital-safety body, or sectoral model.
+action: Keep multi-year governance programs anchored on durable risk controls (inventory, security, vendor
+  terms, accountability) rather than betting on one unlegislated agency structure.
+sources:
+- label: Policy & institutional outlook (review-regulatory-outlook.md)
+  url: null

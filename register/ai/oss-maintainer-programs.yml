@@ -1,0 +1,26 @@
+id: oss-maintainer-programs
+title: 'OSS maintainer programs: Patch the Planet & Anthropic OSS Scanner'
+domain: ai
+status: active
+confidence: confirmed
+audience:
+- code
+delivery:
+- engineering
+jurisdiction: Global
+plan_ref: code-security-plan.md#1-frontier-defensive-ai-programs-what-exists--how-to-apply
+target_date: null
+horizon: 90
+date_label: Opt-in / cohort intake
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Maintainers of critical or widely used open-source projects can apply to OpenAI's Patch the Planet
+  (AI + human-expert triage with Trail of Bits, Calif, HackerOne) and opt in to Anthropic's OSS Scanner
+  (periodic scanning pushing reports, PoCs, and suggested patches).
+action: Apply in parallel across programs if you maintain widely depended-on open-source packages (include
+  download counts, stars, or downstream dependents for criticality review).
+sources:
+- label: Patch the Planet
+  url: https://patchtheplanet.org
+- label: Anthropic OSS Scanner
+  url: https://github.com/anthropics/oss-scanner

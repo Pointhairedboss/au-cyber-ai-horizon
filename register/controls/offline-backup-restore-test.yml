@@ -1,0 +1,25 @@
+id: offline-backup-restore-test
+title: Test one offline backup restore & register for ASD alerts
+domain: controls
+status: active
+confidence: confirmed
+audience:
+- all
+delivery:
+- internal-it
+- msp
+jurisdiction: AU
+plan_ref: infrastructure-plan.md#2-priority-checks-first-14-days
+target_date: null
+horizon: 14
+date_label: Days 1–14
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Automated backup-success emails do not verify recoverability, and email/chat may be unavailable
+  during an active incident.
+action: Restore a real sample of identity (e.g., Active Directory) and your core business system into
+  an isolated environment; verify separate non-domain MFA on backup consoles; join ASD's free Cyber Security
+  Partnership Program; print an offline contact sheet.
+sources:
+- label: ASD Cyber Security Partnership Program (cyber.gov.au); infrastructure-plan.md
+  url: null

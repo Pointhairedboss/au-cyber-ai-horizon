@@ -1,12 +1,13 @@
 # AI-Assisted Code Security Manual: Daybreak, Codex Security & Peer Programs
 
-**Technical Guide for Software Engineers, Engineering Leads & Open-Source Maintainers** · **Date:** 17 December 2026 · **Distribution:** Safe to share publicly *(built exclusively from publicly documented programs, advisories, and documentation — see References)*
+**Technical Plan for Software Engineers, Engineering Leads & Open-Source Maintainers** · **Snapshot:** `v2026.12` (17 December 2026) · **Distribution:** Safe to share publicly *(built exclusively from publicly documented programs, advisories, and documentation — see References)*
 
 > [!NOTE]
 > **Scope & companion documents (Doc B of a three-document pack):**
 > - **This document (Doc B)** is strictly for **teams and maintainers who write or maintain code repositories** (plus web agencies and software vendors).
-> - **If your organisation does not maintain code** — or for **universal infrastructure controls** (24/7 SOC/MDR, MFA, least privilege, helpdesk vishing, RMM blocking, backups, server patching, and executive questions for internal IT or MSPs) — start with **Doc A:** [Baseline Cybersecurity & Infrastructure Uplift Guide](./cyber-infrastructure-uplift-guide-2027.md). *(Code scanning does not replace identity, endpoint, or operational controls.)*
-> - **For executive/Board sign-off:** See the 1-page [Board & ARC Cover Paper](./board-pack-cover-ai-cyber-2027.md).
+> - **If your organisation does not maintain code** — or for **universal infrastructure controls** (24/7 SOC/MDR, MFA, least privilege, helpdesk vishing, RMM blocking, backups, server patching, and executive questions for internal IT or MSPs) — start with **Doc A:** [Baseline Cybersecurity & Infrastructure Uplift Guide](./infrastructure-plan.md). *(Code scanning does not replace identity, endpoint, or operational controls.)*
+> - **For executive/Board sign-off:** See the 1-page [Board & ARC Cover Paper](./board-paper.md).
+> - **Rolling horizon & policy review:** [90/180/360-Day Horizon](./HORIZON.md) · [Regulatory Outlook & Review](./review-regulatory-outlook.md)
 
 ## Overview
 
@@ -16,7 +17,7 @@ Open-source, LLM-driven offensive frameworks (such as **ARTEX**) have compressed
 
 ## 0. First Check: PHP Base Images & Repositories ("PHP2Shell")
 
-Before scanning application code, confirm none of your repositories build on unpatched PHP images affected by **CVE-2026-109618** or **CVE-2026-109619** ("PHP2Shell", CVSS v4.0 **9.2**, unauthenticated RCE in the core PHP engine — full server/CMS patching details in [Doc A, Section 2](./cyber-infrastructure-uplift-guide-2027.md#2-priority-checks-first-14-days)) [3], [4]. Minimum patched releases are PHP **8.5.12**, **8.4.27**, **8.3.36**, and **8.2.35** (or vendor-backported packages) [3]:
+Before scanning application code, confirm none of your repositories build on unpatched PHP images affected by **CVE-2026-109618** or **CVE-2026-109619** ("PHP2Shell", CVSS v4.0 **9.2**, unauthenticated RCE in the core PHP engine — full server/CMS patching details in [Doc A, Section 2](./infrastructure-plan.md#2-priority-checks-first-14-days)) [3], [4]. Minimum patched releases are PHP **8.5.12**, **8.4.27**, **8.3.36**, and **8.2.35** (or vendor-backported packages) [3]:
 
 ```bash
 php -v
@@ -50,7 +51,7 @@ Do not lock yourself into a single vendor. Every major frontier lab now runs a g
    - Submit your project at https://patchtheplanet.org for coordinated AI + human-expert scanning and patch triage (especially useful if you have limited bandwidth to triage reports alone) [7].
    - Also check the **Daybreak access credits** interest form and **Codex for Open Source** (via OpenAI's security/Daybreak pages) for subsidised usage [7].
    - *Note:* Applications are reviewed against project criticality and scope for upcoming cohorts/phases [7] — **do not wait for approval** to start hardening with standard models, `@openai/codex-security`, or Anthropic's `oss-scanner`.
-4. **Data-residency check (Australian / regulated codebases):** OpenAI supports **Australian storage at rest** for eligible Enterprise/Edu/API workspaces, **but model inference (processing) runs overseas** (e.g., US/EU/UAE) [12]. If you work on government, defence, financial-services, healthcare, or client repos bound by Australian data-localisation, residency, or sovereignty requirements (statutory, prudential, or contractual — see [Doc A, Section 6](./cyber-infrastructure-uplift-guide-2027.md#6-australian-accountability--reporting-frameworks-and-board-kpis) for the broader accountability landscape), **never** send regulated records or real production test fixtures to an overseas-inference endpoint — keep repos strictly code-only (scrubbed of secrets and personal data), or use `--provider amazon-bedrock` (AU inference profile) or Azure OpenAI (Australia East) [9], [12].
+4. **Data-residency check (Australian / regulated codebases):** OpenAI supports **Australian storage at rest** for eligible Enterprise/Edu/API workspaces, **but model inference (processing) runs overseas** (e.g., US/EU/UAE) [12]. If you work on government, defence, financial-services, healthcare, or client repos bound by Australian data-localisation, residency, or sovereignty requirements (statutory, prudential, or contractual — see [Doc A, Section 6](./infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis) for the broader accountability landscape), **never** send regulated records or real production test fixtures to an overseas-inference endpoint — keep repos strictly code-only (scrubbed of secrets and personal data), or use `--provider amazon-bedrock` (AU inference profile) or Azure OpenAI (Australia East) [9], [12].
 
 ### 1.2 The Access Bottleneck: Why Labs Gate These Programs — and Practical Ways to Widen Them
 
@@ -272,7 +273,7 @@ Copy this directly into a team ticket or maintainer TODO:
 
 ## 7. Maintainer Account & Supply-Chain Hygiene
 
-AI code scanning addresses **vulnerabilities in code you own**, not compromised maintainer accounts, stolen tokens, or poisoned build pipelines [1], [15]. Pair this manual with the infrastructure controls, IT-readiness questions, and regulatory-accountability overview in [Doc A](./cyber-infrastructure-uplift-guide-2027.md), and apply these repository-level controls:
+AI code scanning addresses **vulnerabilities in code you own**, not compromised maintainer accounts, stolen tokens, or poisoned build pipelines [1], [15]. Pair this manual with the infrastructure controls, IT-readiness questions, and regulatory-accountability overview in [Doc A](./infrastructure-plan.md), and apply these repository-level controls:
 
 - **Hardware-key 2FA (FIDO2/passkey)** on GitHub, GitLab, npm, PyPI, RubyGems, crates.io, Docker Hub, and your email account (account recovery depends on your inbox).
 - **Eliminate long-lived publish tokens:** Migrate package releases to **OIDC Trusted Publishing** (npm, PyPI, RubyGems, etc.) so there is no static token to steal.

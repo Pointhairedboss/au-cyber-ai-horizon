@@ -1,0 +1,26 @@
+id: privacy-apps-adm
+title: Privacy Act APPs 1.7–1.9 (ADM transparency) in force
+domain: law
+status: active
+confidence: confirmed
+audience:
+- board
+- all
+delivery:
+- legal
+- internal-it
+jurisdiction: AU-Cth
+plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+target_date: 2026-12-10
+horizon: null
+date_label: null
+added_in: v2026.12
+review_by: 2027-03-17
+summary: Automated decision-making (ADM) privacy-policy disclosure rules under the Privacy and Other Legislation
+  Amendment Act 2024 (Cth) (No. 128) commenced on 10 December 2026 for APP entities (Commonwealth agencies,
+  private organisations over A$3M turnover, and specified smaller carve-ins regardless of turnover).
+action: Confirm with legal counsel whether your organisation is an APP entity and update your public privacy
+  policy if automated systems substantially inform decisions affecting individuals.
+sources:
+- label: Privacy and Other Legislation Amendment Act 2024 (Cth), No. 128; OAIC (oaic.gov.au)
+  url: null

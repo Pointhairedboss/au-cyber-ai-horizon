@@ -1,0 +1,25 @@
+id: privacy-tranche-2
+title: Privacy Act Tranche 2 reform (exposure draft)
+domain: law
+status: watch
+confidence: proposed
+audience:
+- board
+- all
+delivery:
+- legal
+jurisdiction: AU-Cth
+plan_ref: infrastructure-plan.md#6-australian-accountability--reporting-frameworks-and-board-kpis
+target_date: null
+horizon: 360
+date_label: Not yet introduced
+added_in: v2026.12
+review_by: 2027-06-15
+summary: Exposure draft of the Privacy Amendment (Personal Data Protection) Bill 2026 released 31 August
+  2026 (not yet introduced). Proposals include tightening NDB notification toward 72 hours, a fair-and-reasonable
+  test, and controller/processor distinctions.
+action: Design internal incident-triage playbooks and vendor breach SLAs (≤ 24 hours) so you are already
+  ahead of a potential 72-hour statutory breach-reporting clock.
+sources:
+- label: Attorney-General's Department exposure draft, 31 Aug 2026 (ag.gov.au)
+  url: null
