@@ -78,6 +78,8 @@ For most organisations, AI risk enters through **commercial software renewals**,
   5. **Incident notice & auditability:** How quickly will you notify us of a security breach **or** a misaligned/uncontained AI incident *(aim for **≤ 24–72 hours**, or **≤ 4–8 hours** if you carry a 12-hour SOCI critical-incident clock)*, and do you provide audit logs of prompts/actions?
   6. **Accuracy, IP & liability:** Do you provide output-IP/copyright indemnity, human-review documentation, and technical disclosures we need to meet APP 1.7–1.9 or *Digital Duty of Care* obligations [3], [4]?
 
+*Optional:* [vendor notes](./vendors.md) list factual, vendor-supplied descriptions of AI governance tooling. Entries are not endorsements; verify every claim.
+
 ---
 
 ## 5. Three "Trust, But Verify" Questions for Management & AI Vendors
